@@ -1,0 +1,19 @@
+<map id="ResetDevice" name="ResetDevice">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,45,109,70"/>
+<area shape="rect" id="Node000002" href="$imgui__impl__dx9_8cpp.html#aecce01ad4b6c159c2556e58829d6cdfd" title=" " alt="" coords="157,5,376,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="109,47,143,42,144,47,110,52"/>
+<area shape="rect" id="Node000003" href="$imgui__impl__dx9_8cpp.html#a804e9baf417a8919403b887f2a53d1ff" title=" " alt="" coords="169,69,365,109"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="110,63,156,70,155,75,109,68"/>
+<area shape="rect" id="Node000004" href="$namespaceImGui.html#a3edc2b6129cbf1e8d247c6d03c344065" title=" " alt="" coords="456,51,619,77"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="365,78,442,70,443,76,365,83"/>
+<area shape="rect" id="Node000005" href="$imgui__impl__dx9_8cpp.html#a023a07e647a6caab9fa980bf6aa98475" title=" " alt="" coords="424,101,651,126"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="365,95,411,99,410,105,365,101"/>
+<area shape="rect" id="Node000006" href="$structImTextureData.html#a70eaa73e5355debcada462a50e5bab0b" title=" " alt="" coords="706,26,893,51"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="607,98,650,86,673,73,698,60,721,53,722,58,700,65,676,78,652,90,609,103"/>
+<area shape="rect" id="Node000007" href="$structImTextureData.html#ae7e2edcf13504e8c6de654c5e4127d3b" title=" " alt="" coords="699,75,900,101"/>
+<area shape="poly" id="edge6_Node000005_Node000007" title=" " alt="" coords="651,100,685,96,686,102,651,105"/>
+<area shape="rect" id="Node000008" href="$structImTextureData.html#a95ba3b442e17cc2a7c9ab4b538011005" title=" " alt="" coords="705,125,893,150"/>
+<area shape="poly" id="edge7_Node000005_Node000008" title=" " alt="" coords="651,121,692,125,691,130,651,126"/>
+<area shape="rect" id="Node000009" href="$structImTextureData.html#ab8d44d2241e397f28649e6cc606da1ec" title=" " alt="" coords="708,174,891,199"/>
+<area shape="poly" id="edge8_Node000005_Node000009" title=" " alt="" coords="580,123,699,159,734,168,732,173,698,164,579,129"/>
+</map>

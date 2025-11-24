@@ -1,0 +1,9 @@
+<map id="ImGui_ImplAllegro5_Init" name="ImGui_ImplAllegro5_Init">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,55,184,80"/>
+<area shape="rect" id="Node000002" href="$namespaceImGui.html#a3179e560812f878f3961ce803a5d9302" title=" " alt="" coords="260,5,367,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="151,52,246,30,247,35,152,57"/>
+<area shape="rect" id="Node000003" href="$namespaceImGui.html#a3edc2b6129cbf1e8d247c6d03c344065" title=" " alt="" coords="232,55,395,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="184,65,218,65,218,70,184,70"/>
+<area shape="rect" id="Node000004" href="$imgui__impl__allegro5_8cpp.html#a51b5f14a5b59eacde20aa19091f3d253" title=" " alt="" coords="238,105,389,145"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="145,77,226,99,224,104,143,83"/>
+</map>

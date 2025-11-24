@@ -1,0 +1,17 @@
+<map id="ImGuiSelectionBasicStorage::GetStorageIdFromIndex" name="ImGuiSelectionBasicStorage::GetStorageIdFromIndex">
+<area shape="rect" id="Node000001" title=" " alt="" coords="717,69,924,109"/>
+<area shape="rect" id="Node000002" href="$structExampleSelectionWithDeletion.html#aa040ee356abd37ae15d34eaae8b53822" title=" " alt="" coords="445,5,669,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="724,69,640,48,641,43,725,63"/>
+<area shape="rect" id="Node000004" href="$structExampleSelectionWithDeletion.html#a741d9367a06463991c3171a06c0924c8" title=" " alt="" coords="445,69,669,109"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="703,92,670,92,670,87,703,87"/>
+<area shape="rect" id="Node000005" href="$structImGuiSelectionBasicStorage.html#a5da8efc0dbe1611b3f980afba295110a" title=" " alt="" coords="454,133,661,173"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="725,115,641,136,640,131,724,110"/>
+<area shape="rect" id="Node000003" href="$structExampleAssetsBrowser.html#a2b36e1f9b7d764e547611baa4c7fd8d1" title=" " alt="" coords="217,69,391,109"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="465,51,384,72,383,67,464,46"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="432,92,392,92,392,87,432,87"/>
+<area shape="poly" id="edge8_Node000005_Node000003" title=" " alt="" coords="464,132,383,112,384,107,465,127"/>
+<area shape="rect" id="Node000006" href="$structExampleDualListBox.html#aab28206553b6614372697f40dbc4c9a8" title=" " alt="" coords="211,133,397,173"/>
+<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="440,156,398,156,398,151,440,151"/>
+<area shape="rect" id="Node000007" href="$structExampleDualListBox.html#a1413fd803c568a0d4b98a8f3c59af1be" title=" " alt="" coords="5,133,163,173"/>
+<area shape="poly" id="edge7_Node000006_Node000007" title=" " alt="" coords="197,156,163,156,163,151,197,151"/>
+</map>

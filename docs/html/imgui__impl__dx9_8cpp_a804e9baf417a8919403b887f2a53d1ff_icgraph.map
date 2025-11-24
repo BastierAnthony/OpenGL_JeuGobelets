@@ -1,0 +1,10 @@
+<map id="ImGui_ImplDX9_InvalidateDeviceObjects" name="ImGui_ImplDX9_InvalidateDeviceObjects">
+<area shape="rect" id="Node000001" title=" " alt="" coords="351,23,547,63"/>
+<area shape="rect" id="Node000002" href="$imgui__impl__dx9_8cpp.html#a5e30073c13a72eb3d578541e796cf646" title=" " alt="" coords="108,5,303,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="337,34,303,31,303,25,337,29"/>
+<area shape="rect" id="Node000004" href="$external_2imgui_2examples_2example__win32__directx9_2main_8cpp.html#a56172de98a5b7370d34478ff4aa164d4" title=" " alt="" coords="153,55,257,80"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="337,57,258,65,257,60,337,52"/>
+<area shape="rect" id="Node000003" href="$external_2imgui_2examples_2example__win32__directx9_2main_8cpp.html#a2c3f6775325c30275d11c6abee2db6a0" title=" " alt="" coords="5,31,60,56"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="105,35,60,42,60,37,105,30"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="139,61,60,50,61,44,140,56"/>
+</map>

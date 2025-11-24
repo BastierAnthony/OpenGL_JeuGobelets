@@ -1,0 +1,17 @@
+<map id="ImGui_ImplSDL2_NewFrame" name="ImGui_ImplSDL2_NewFrame">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,79,212,104"/>
+<area shape="rect" id="Node000002" href="$structImGuiIO.html#ab6423058bbb3503c3cf66e0e45ee606d" title=" " alt="" coords="260,29,471,55"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="175,76,285,55,286,60,176,81"/>
+<area shape="rect" id="Node000007" href="$namespaceImGui.html#a0180211f23fc10807dfc3d2f6e8681f9" title=" " alt="" coords="280,79,451,104"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="212,89,266,89,266,94,212,94"/>
+<area shape="rect" id="Node000008" href="$namespaceImGui.html#a3179e560812f878f3961ce803a5d9302" title=" " alt="" coords="312,128,419,153"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="176,101,299,125,298,130,175,107"/>
+<area shape="rect" id="Node000003" href="$imgui__internal_8h.html#abdcefbb33d95328c48024e937977e0d8" title=" " alt="" coords="561,5,633,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="471,28,547,20,547,26,471,34"/>
+<area shape="rect" id="Node000004" href="$structImVector.html#aab5df48e0711a48bd12f3206e08c4108" title=" " alt="" coords="519,55,676,80"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="471,51,505,55,505,60,471,56"/>
+<area shape="rect" id="Node000005" href="$structImVector.html#a3a097635d464b1b70dc7d59996a88b28" title=" " alt="" coords="724,29,913,55"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="676,56,710,52,711,57,677,61"/>
+<area shape="rect" id="Node000006" href="$structImVector.html#a0f14f5736c3372157856eebb67123b75" title=" " alt="" coords="750,79,887,104"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="677,73,737,80,736,85,676,79"/>
+</map>

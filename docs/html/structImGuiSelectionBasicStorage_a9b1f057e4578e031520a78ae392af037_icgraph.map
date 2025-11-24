@@ -1,0 +1,23 @@
+<map id="ImGuiSelectionBasicStorage::Clear" name="ImGuiSelectionBasicStorage::Clear">
+<area shape="rect" id="Node000001" title=" " alt="" coords="717,133,924,173"/>
+<area shape="rect" id="Node000002" href="$structExampleSelectionWithDeletion.html#aa040ee356abd37ae15d34eaae8b53822" title=" " alt="" coords="445,5,669,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="781,127,729,93,668,60,637,48,639,43,670,55,731,88,784,123"/>
+<area shape="rect" id="Node000004" href="$structImGuiSelectionBasicStorage.html#a5da8efc0dbe1611b3f980afba295110a" title=" " alt="" coords="454,133,661,173"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="704,156,661,156,661,151,704,151"/>
+<area shape="rect" id="Node000007" href="$structExampleAssetsBrowser.html#a62ad4a50da3fa63f0b60e51742f112da" title=" " alt="" coords="470,69,645,109"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="724,133,640,112,641,107,725,127"/>
+<area shape="rect" id="Node000008" href="$structExampleDualListBox.html#ad6cacee15ae085f2074e346c542ec820" title=" " alt="" coords="225,195,383,235"/>
+<area shape="poly" id="edge9_Node000001_Node000008" title=" " alt="" coords="722,179,670,188,517,205,383,214,383,209,517,200,669,183,721,173"/>
+<area shape="rect" id="Node000009" href="$structExampleDualListBox.html#a698e8cfeb3feee52d68b5785bc0c84e1" title=" " alt="" coords="225,259,383,299"/>
+<area shape="poly" id="edge11_Node000001_Node000009" title=" " alt="" coords="764,181,670,216,595,235,518,251,383,272,382,267,517,245,593,230,669,211,762,176"/>
+<area shape="rect" id="Node000003" href="$structExampleAssetsBrowser.html#a2b36e1f9b7d764e547611baa4c7fd8d1" title=" " alt="" coords="217,67,391,107"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="461,51,388,69,387,64,460,46"/>
+<area shape="poly" id="edge6_Node000004_Node000003" title=" " alt="" coords="467,132,380,109,382,104,468,127"/>
+<area shape="rect" id="Node000005" href="$structExampleDualListBox.html#aab28206553b6614372697f40dbc4c9a8" title=" " alt="" coords="211,131,397,171"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="440,155,398,154,398,149,440,149"/>
+<area shape="rect" id="Node000006" href="$structExampleDualListBox.html#a1413fd803c568a0d4b98a8f3c59af1be" title=" " alt="" coords="5,195,163,235"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="222,177,154,197,153,192,221,172"/>
+<area shape="poly" id="edge8_Node000007_Node000003" title=" " alt="" coords="456,91,392,90,392,85,456,86"/>
+<area shape="poly" id="edge10_Node000008_Node000006" title=" " alt="" coords="211,217,163,217,163,212,211,212"/>
+<area shape="poly" id="edge12_Node000009_Node000006" title=" " alt="" coords="221,257,153,237,154,232,222,252"/>
+</map>

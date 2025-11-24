@@ -1,0 +1,15 @@
+<map id="ImGui_ImplOpenGL2_DestroyDeviceObjects" name="ImGui_ImplOpenGL2_DestroyDeviceObjects">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,45,220,85"/>
+<area shape="rect" id="Node000002" href="$namespaceImGui.html#a3edc2b6129cbf1e8d247c6d03c344065" title=" " alt="" coords="292,23,455,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="220,50,278,43,279,49,220,55"/>
+<area shape="rect" id="Node000003" href="$imgui__impl__opengl2_8cpp.html#ae931235e0660ed9f11e5ca6ab27b72eb" title=" " alt="" coords="268,73,479,113"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="220,74,255,77,254,83,220,79"/>
+<area shape="rect" id="Node000004" href="$structImTextureData.html#a70eaa73e5355debcada462a50e5bab0b" title=" " alt="" coords="534,5,721,31"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="438,70,478,57,526,39,555,31,556,37,527,45,480,62,439,75"/>
+<area shape="rect" id="Node000005" href="$structImTextureData.html#ae7e2edcf13504e8c6de654c5e4127d3b" title=" " alt="" coords="527,55,728,80"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="478,80,513,76,513,81,479,85"/>
+<area shape="rect" id="Node000006" href="$structImTextureData.html#a95ba3b442e17cc2a7c9ab4b538011005" title=" " alt="" coords="533,104,721,129"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="479,100,520,104,520,109,478,105"/>
+<area shape="rect" id="Node000007" href="$structImTextureData.html#ab8d44d2241e397f28649e6cc606da1ec" title=" " alt="" coords="536,153,719,179"/>
+<area shape="poly" id="edge6_Node000003_Node000007" title=" " alt="" coords="436,110,527,138,561,147,560,152,526,143,435,115"/>
+</map>

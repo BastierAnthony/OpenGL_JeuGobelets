@@ -1,0 +1,17 @@
+<map id="ImGui_ImplSDLRenderer2_DestroyDeviceObjects" name="ImGui_ImplSDLRenderer2_DestroyDeviceObjects">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,69,195,109"/>
+<area shape="rect" id="Node000002" href="$namespaceImGui.html#a3edc2b6129cbf1e8d247c6d03c344065" title=" " alt="" coords="256,47,419,72"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="194,74,242,68,243,74,195,80"/>
+<area shape="rect" id="Node000003" href="$imgui__impl__sdlrenderer2_8cpp.html#ad5d1e6373910cd4b0f60c37771791b9a" title=" " alt="" coords="243,97,432,137"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="195,97,229,101,229,107,194,102"/>
+<area shape="rect" id="Node000004" href="$structImTextureData.html#aa5742593953fabdb7cbee5608327914c" title=" " alt="" coords="490,5,671,31"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="404,94,431,81,444,71,454,60,464,50,479,40,495,33,497,38,481,44,467,54,458,64,448,75,433,86,406,99"/>
+<area shape="rect" id="Node000005" href="$structImTextureData.html#a70eaa73e5355debcada462a50e5bab0b" title=" " alt="" coords="487,55,674,80"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="432,95,504,80,505,85,433,100"/>
+<area shape="rect" id="Node000006" href="$structImTextureData.html#ae7e2edcf13504e8c6de654c5e4127d3b" title=" " alt="" coords="480,104,681,129"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="432,114,466,114,466,119,432,119"/>
+<area shape="rect" id="Node000007" href="$structImTextureData.html#a95ba3b442e17cc2a7c9ab4b538011005" title=" " alt="" coords="487,153,675,179"/>
+<area shape="poly" id="edge6_Node000003_Node000007" title=" " alt="" coords="433,133,505,148,504,153,432,138"/>
+<area shape="rect" id="Node000008" href="$structImTextureData.html#ab8d44d2241e397f28649e6cc606da1ec" title=" " alt="" coords="489,203,672,228"/>
+<area shape="poly" id="edge7_Node000003_Node000008" title=" " alt="" coords="373,134,423,162,481,188,508,196,506,201,479,192,421,166,371,139"/>
+</map>

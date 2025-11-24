@@ -1,0 +1,15 @@
+<map id="ImGuiNavItemData::Clear" name="ImGuiNavItemData::Clear">
+<area shape="rect" id="Node000001" title=" " alt="" coords="797,42,988,67"/>
+<area shape="rect" id="Node000002" href="$structImGuiNavItemData.html#a205c145590dd784050377c628c2a1e44" title=" " alt="" coords="523,5,745,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="784,45,745,41,745,35,784,40"/>
+<area shape="rect" id="Node000003" href="$namespaceImGui.html#aaab3763774b822dca0070fa76924d3ef" title=" " alt="" coords="519,70,749,95"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="784,69,750,73,749,68,784,64"/>
+<area shape="rect" id="Node000004" href="$namespaceImGui.html#ad2df2e91500b9ebd279b825684750bb5" title=" " alt="" coords="293,45,429,70"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="505,73,429,66,430,61,505,68"/>
+<area shape="rect" id="Node000005" href="$namespaceImGui.html#ae85e5fba7e88cea8bd3ba5b687c979f2" title=" " alt="" coords="252,94,471,119"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="505,97,471,100,471,94,505,91"/>
+<area shape="rect" id="Node000006" href="$structExampleAppConsole.html#a0518a09c7e8648dd52c7c06df19ac17a" title=" " alt="" coords="5,65,204,90"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="238,95,204,91,205,86,239,90"/>
+<area shape="rect" id="Node000007" href="$structExampleAssetsBrowser.html#a2b36e1f9b7d764e547611baa4c7fd8d1" title=" " alt="" coords="17,115,192,155"/>
+<area shape="poly" id="edge6_Node000005_Node000007" title=" " alt="" coords="239,123,192,128,192,123,238,117"/>
+</map>

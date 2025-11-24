@@ -1,0 +1,16 @@
+<map id="ImGui::GcCompactTransientMiscBuffers" name="ImGui::GcCompactTransientMiscBuffers">
+<area shape="rect" id="Node000001" title=" " alt="" coords="495,47,697,87"/>
+<area shape="rect" id="Node000002" href="$namespaceImGui.html#ab3f1fc018f903b7ad79fd10663375774" title=" " alt="" coords="308,55,447,80"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="481,70,447,70,447,65,481,65"/>
+<area shape="rect" id="Node000003" href="$classUserInterface.html#abe29855302723b2f4b14c9d4295c7df1" title=" " alt="" coords="108,5,260,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="313,54,234,33,236,28,315,49"/>
+<area shape="rect" id="Node000005" href="$external_2imgui_2examples_2example__allegro5_2main_8cpp.html#a2c3f6775325c30275d11c6abee2db6a0" title=" " alt="" coords="157,55,211,80"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="294,70,212,70,212,65,294,65"/>
+<area shape="rect" id="Node000006" href="$external_2imgui_2examples_2example__glut__opengl2_2main_8cpp.html#a4c41f1a1f60dcb4882836741b9206efc" title=" " alt="" coords="127,128,241,153"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="331,87,220,130,218,125,329,82"/>
+<area shape="rect" id="Node000004" href="$main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title=" " alt="" coords="5,5,60,31"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="94,21,60,21,60,15,94,15"/>
+<area shape="poly" id="edge7_Node000006_Node000006" title=" " alt="" coords="210,117,202,110,184,107,169,109,160,113,159,119,163,127,159,129,153,120,156,110,167,104,184,101,205,105,214,113"/>
+<area shape="rect" id="Node000007" href="$external_2imgui_2examples_2example__glut__opengl2_2main_8cpp.html#a3c04138a5bfe5d72780bb7e82a18e627" title=" " alt="" coords="5,128,60,153"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="113,143,60,143,60,138,113,138"/>
+</map>

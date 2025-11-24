@@ -1,0 +1,13 @@
+<map id="glfwSetMonitorCallback" name="glfwSetMonitorCallback">
+<area shape="rect" id="Node000001" title="Sets the monitor configuration callback." alt="" coords="811,31,987,56"/>
+<area shape="rect" id="Node000002" href="$imgui__impl__glfw_8cpp.html#a6fe1ba0e49c2da76f4f28856bc8511fb" title=" " alt="" coords="521,5,757,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="797,36,757,32,758,27,797,31"/>
+<area shape="rect" id="Node000003" href="$imgui__impl__glfw_8cpp.html#aa7cddd7ef946da421374a6bea12db744" title=" " alt="" coords="516,55,763,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="797,55,763,59,763,53,797,50"/>
+<area shape="rect" id="Node000004" href="$imgui__impl__glfw_8cpp.html#a983c2903ccb938fea5ecdd4d53e54704" title=" " alt="" coords="271,55,468,80"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="502,70,468,70,468,65,502,65"/>
+<area shape="rect" id="Node000005" href="$external_2imgui_2examples_2example__glfw__opengl2_2main_8cpp.html#a2c3f6775325c30275d11c6abee2db6a0" title=" " alt="" coords="87,29,141,55"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="256,59,141,47,142,42,257,54"/>
+<area shape="rect" id="Node000006" href="$classUserInterface.html#ae588b2ff1711a016dd4c6fc5002c0841" title=" " alt="" coords="5,79,223,104"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="257,81,223,84,223,78,256,75"/>
+</map>

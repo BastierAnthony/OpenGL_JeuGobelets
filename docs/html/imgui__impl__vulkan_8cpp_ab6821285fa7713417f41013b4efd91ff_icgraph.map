@@ -1,0 +1,16 @@
+<map id="ImGui_ImplVulkan_DestroyFrameRenderBuffers" name="ImGui_ImplVulkan_DestroyFrameRenderBuffers">
+<area shape="rect" id="Node000001" title=" " alt="" coords="895,37,1093,77"/>
+<area shape="rect" id="Node000002" href="$imgui__impl__vulkan_8cpp.html#ae1271c0808a7961eec36e864613f2e1d" title=" " alt="" coords="648,37,847,77"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="881,60,847,60,847,55,881,55"/>
+<area shape="rect" id="Node000003" href="$imgui__impl__vulkan_8cpp.html#a74aab8119e9e91d8932f955546dcd973" title=" " alt="" coords="384,5,583,45"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="634,46,583,40,583,35,635,41"/>
+<area shape="rect" id="Node000006" href="$imgui__impl__vulkan_8cpp.html#ae028fe3e0796e9960d9aa5119df87f4f" title=" " alt="" coords="367,69,600,109"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="635,74,601,78,600,73,634,68"/>
+<area shape="rect" id="Node000004" href="$imgui__impl__vulkan_8cpp.html#a5d24b6d00ffdc460712b1966199c28a2" title=" " alt="" coords="108,13,319,38"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="370,28,319,28,319,23,370,23"/>
+<area shape="rect" id="Node000005" href="$external_2imgui_2examples_2example__glfw__vulkan_2main_8cpp.html#a2c3f6775325c30275d11c6abee2db6a0" title=" " alt="" coords="5,38,60,63"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="110,43,60,50,60,44,109,37"/>
+<area shape="poly" id="edge6_Node000006_Node000005" title=" " alt="" coords="353,81,60,56,61,50,353,76"/>
+<area shape="rect" id="Node000007" href="$external_2imgui_2examples_2example__win32__vulkan_2main_8cpp.html#aa726a6316fd5b9e2520d1c71670ccc16" title=" " alt="" coords="174,114,253,139"/>
+<area shape="poly" id="edge7_Node000006_Node000007" title=" " alt="" coords="353,110,253,124,253,119,353,105"/>
+</map>

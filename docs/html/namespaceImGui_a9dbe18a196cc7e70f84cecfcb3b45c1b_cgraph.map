@@ -1,0 +1,24 @@
+<map id="ImGui::TableLoadSettings" name="ImGui::TableLoadSettings">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,95,192,121"/>
+<area shape="rect" id="Node000002" href="$structImGuiTableSettings.html#ae26859503d7552a9d4efe351d8f9f7a2" title=" " alt="" coords="272,5,428,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="137,93,274,47,276,52,139,98"/>
+<area shape="rect" id="Node000003" href="$structImChunkStream.html#ab3dccb857d0b35ae295d14ff7f9dd0ac" title=" " alt="" coords="508,20,680,60"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="192,93,494,51,495,56,192,98"/>
+<area shape="rect" id="Node000006" href="$namespaceImGui.html#a4824b64a0052e57fdb17c90331fb39cd" title=" " alt="" coords="240,174,460,199"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="135,118,241,155,286,168,284,173,239,160,133,123"/>
+<area shape="rect" id="Node000008" href="$namespaceImGui.html#a8884e5118f923137c19aee0d84a438c9" title=" " alt="" coords="243,121,457,146"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="193,115,229,118,229,124,192,120"/>
+<area shape="rect" id="Node000004" href="$structImChunkStream.html#a10a9b29c856b3f84ce8811ebfaf2cfe8" title=" " alt="" coords="746,87,917,113"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="675,58,768,81,767,87,673,63"/>
+<area shape="rect" id="Node000005" href="$structImChunkStream.html#a5c7faa90ac7fa02140a3298dbfdd5cad" title=" " alt="" coords="752,31,911,57"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="680,39,738,40,738,45,680,44"/>
+<area shape="rect" id="Node000007" href="$structImChunkStream.html#a385c84c0a5eca2d402f3550530af587e" title=" " alt="" coords="517,199,671,239"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="447,197,504,204,504,210,447,202"/>
+<area shape="poly" id="edge8_Node000008_Node000004" title=" " alt="" coords="458,133,508,133,594,137,632,137,680,133,704,128,727,121,762,113,763,118,729,127,705,134,680,139,632,143,594,142,508,139,457,138"/>
+<area shape="rect" id="Node000009" href="$structImChunkStream.html#a3a99f21ce1867d694104d740ac7ab133" title=" " alt="" coords="512,84,676,124"/>
+<area shape="poly" id="edge9_Node000008_Node000009" title=" " alt="" coords="455,118,498,113,499,118,456,123"/>
+<area shape="poly" id="edge10_Node000009_Node000004" title=" " alt="" coords="676,100,732,99,732,104,676,105"/>
+<area shape="poly" id="edge12_Node000009_Node000005" title=" " alt="" coords="673,81,767,57,768,63,675,86"/>
+<area shape="rect" id="Node000010" href="$structImChunkStream.html#a1a83609aaee47cf8b59a8ae09a04a06b" title=" " alt="" coords="728,137,935,162"/>
+<area shape="poly" id="edge11_Node000009_Node000010" title=" " alt="" coords="677,117,752,131,751,137,676,122"/>
+</map>

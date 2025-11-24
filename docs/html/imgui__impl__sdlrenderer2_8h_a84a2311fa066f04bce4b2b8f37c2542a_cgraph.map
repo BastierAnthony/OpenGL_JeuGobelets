@@ -1,0 +1,13 @@
+<map id="ImGui_ImplSDLRenderer2_UpdateTexture" name="ImGui_ImplSDLRenderer2_UpdateTexture">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,97,195,137"/>
+<area shape="rect" id="Node000002" href="$structImTextureData.html#aa5742593953fabdb7cbee5608327914c" title=" " alt="" coords="253,5,434,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="133,94,183,66,242,40,265,32,266,37,244,44,185,71,135,99"/>
+<area shape="rect" id="Node000003" href="$structImTextureData.html#a70eaa73e5355debcada462a50e5bab0b" title=" " alt="" coords="250,55,437,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="194,95,266,80,267,85,195,100"/>
+<area shape="rect" id="Node000004" href="$structImTextureData.html#ae7e2edcf13504e8c6de654c5e4127d3b" title=" " alt="" coords="243,104,444,129"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="195,114,229,114,229,119,195,119"/>
+<area shape="rect" id="Node000005" href="$structImTextureData.html#a95ba3b442e17cc2a7c9ab4b538011005" title=" " alt="" coords="249,153,437,179"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="195,133,267,148,266,153,194,138"/>
+<area shape="rect" id="Node000006" href="$structImTextureData.html#ab8d44d2241e397f28649e6cc606da1ec" title=" " alt="" coords="252,203,435,228"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="136,134,186,162,244,188,270,196,269,201,242,192,184,166,133,139"/>
+</map>

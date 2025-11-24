@@ -1,0 +1,9 @@
+<map id="glfwSetInputMode" name="glfwSetInputMode">
+<area shape="rect" id="Node000001" title="Sets an input option for the specified window." alt="" coords="240,55,379,80"/>
+<area shape="rect" id="Node000002" href="$classFPSControls.html#aef6f1096d7cbfb9565fc9a1bea9de621" title=" " alt="" coords="5,5,192,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="241,54,153,33,154,28,242,49"/>
+<area shape="rect" id="Node000003" href="$main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title=" " alt="" coords="71,55,126,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="226,70,126,70,126,65,226,65"/>
+<area shape="rect" id="Node000004" href="$classNavigationControls.html#a3410cd319365f09e0044ff519cc67fb0" title=" " alt="" coords="21,105,176,145"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="249,86,173,107,172,102,248,81"/>
+</map>

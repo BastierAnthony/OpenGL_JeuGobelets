@@ -1,0 +1,20 @@
+<map id="ImDrawList::AddBezierQuadratic" name="ImDrawList::AddBezierQuadratic">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,109,239,135"/>
+<area shape="rect" id="Node000002" href="$structImDrawList.html#af48c5212d06ca5967f70da33ffadbc86" title=" " alt="" coords="287,45,523,85"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="185,107,292,85,293,90,186,112"/>
+<area shape="rect" id="Node000008" href="$structImDrawList.html#a828d944325ed58d8b57abd3647bffaaf" title=" " alt="" coords="318,109,491,135"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="239,119,304,119,304,125,239,125"/>
+<area shape="rect" id="Node000009" href="$structImDrawList.html#a60bf9040ef3d09b39c4ba8f5a2a68ae9" title=" " alt="" coords="318,159,491,184"/>
+<area shape="poly" id="edge9_Node000001_Node000009" title=" " alt="" coords="196,132,318,154,317,159,195,137"/>
+<area shape="rect" id="Node000003" href="$structImVector.html#a2d80e87e81b1b01143c8d8be93e6fde1" title=" " alt="" coords="597,5,715,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="512,42,583,29,584,34,513,47"/>
+<area shape="rect" id="Node000004" href="$imgui__draw_8cpp.html#a9b3ec0353c3a10709ad21985942613da" title=" " alt="" coords="571,55,741,80"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="523,63,557,64,557,69,523,69"/>
+<area shape="rect" id="Node000005" href="$structImVector.html#aab5df48e0711a48bd12f3206e08c4108" title=" " alt="" coords="577,105,735,131"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="500,82,583,100,582,105,499,87"/>
+<area shape="rect" id="Node000006" href="$structImVector.html#a3a097635d464b1b70dc7d59996a88b28" title=" " alt="" coords="789,80,979,105"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="735,107,775,102,776,107,735,112"/>
+<area shape="rect" id="Node000007" href="$structImVector.html#a0f14f5736c3372157856eebb67123b75" title=" " alt="" coords="815,129,953,155"/>
+<area shape="poly" id="edge6_Node000005_Node000007" title=" " alt="" coords="735,124,802,131,802,136,735,129"/>
+<area shape="poly" id="edge8_Node000008_Node000005" title=" " alt="" coords="492,118,564,117,564,122,492,123"/>
+</map>

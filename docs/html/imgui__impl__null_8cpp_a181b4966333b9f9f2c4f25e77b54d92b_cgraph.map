@@ -1,0 +1,10 @@
+<map id="ImGui_ImplNull_Init" name="ImGui_ImplNull_Init">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,31,156,56"/>
+<area shape="rect" id="Node000002" href="$imgui__impl__null_8cpp.html#a27f49c2c905b2ef5561d2283b7e9d0a0" title=" " alt="" coords="204,5,411,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="156,32,190,28,191,34,157,38"/>
+<area shape="rect" id="Node000004" href="$imgui__impl__null_8cpp.html#ad19ebe60bcbb31e58bf82a599d2899f8" title=" " alt="" coords="209,55,406,80"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="157,49,195,53,195,58,156,54"/>
+<area shape="rect" id="Node000003" href="$namespaceImGui.html#a3179e560812f878f3961ce803a5d9302" title=" " alt="" coords="459,31,565,56"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="411,28,446,32,445,38,410,33"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="406,53,444,49,445,54,406,58"/>
+</map>

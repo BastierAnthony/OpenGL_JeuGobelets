@@ -1,0 +1,20 @@
+<map id="ImGui::MemAlloc" name="ImGui::MemAlloc">
+<area shape="rect" id="Node000001" title=" " alt="" coords="1100,159,1235,185"/>
+<area shape="rect" id="Node000002" href="$structExampleAppConsole.html#ab81253ac3575f7fcd63a61c7f5820913" title=" " alt="" coords="888,152,1052,192"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1086,175,1052,175,1052,169,1086,169"/>
+<area shape="rect" id="Node000003" href="$structExampleAppConsole.html#a719354ce6be7481923a5fd702e785952" title=" " alt="" coords="676,120,840,160"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="874,160,840,155,840,150,875,155"/>
+<area shape="rect" id="Node000006" href="$structExampleAppConsole.html#aa1e8bf1f3795cbc41597e1ff081c6589" title=" " alt="" coords="464,184,628,224"/>
+<area shape="poly" id="edge10_Node000002_Node000006" title=" " alt="" coords="875,182,628,201,628,195,874,176"/>
+<area shape="rect" id="Node000004" href="$structExampleAppConsole.html#a0518a09c7e8648dd52c7c06df19ac17a" title=" " alt="" coords="5,70,204,95"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="673,119,628,111,515,97,401,90,204,84,204,79,401,84,515,92,628,105,674,114"/>
+<area shape="rect" id="Node000005" href="$structExampleAppConsole.html#a405521e6aa8f97954b67315baf8d6147" title=" " alt="" coords="464,120,628,160"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="662,143,628,143,628,137,662,137"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="679,167,614,187,612,181,677,162"/>
+<area shape="rect" id="Node000007" href="$structExampleAppConsole.html#a0bc85c5dd2bef56ae1a64697be00ec87" title=" " alt="" coords="464,5,628,45"/>
+<area shape="poly" id="edge7_Node000003_Node000007" title=" " alt="" coords="711,115,627,66,590,48,592,43,629,62,714,111"/>
+<area shape="poly" id="edge6_Node000006_Node000004" title=" " alt="" coords="458,183,152,98,153,93,460,178"/>
+<area shape="rect" id="Node000008" href="$structExampleAppConsole.html#a394debe3cbf3cfd93b9bfd2835a4fdec" title=" " alt="" coords="252,5,416,45"/>
+<area shape="poly" id="edge8_Node000007_Node000008" title=" " alt="" coords="450,28,416,28,416,23,450,23"/>
+<area shape="poly" id="edge9_Node000008_Node000004" title=" " alt="" coords="241,51,157,73,156,67,240,46"/>
+</map>

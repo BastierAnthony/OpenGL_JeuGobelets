@@ -1,0 +1,12 @@
+<map id="ImGui_ImplSDLGPU3_DestroyDeviceObjects" name="ImGui_ImplSDLGPU3_DestroyDeviceObjects">
+<area shape="rect" id="Node000001" title=" " alt="" coords="647,35,863,75"/>
+<area shape="rect" id="Node000002" href="$imgui__impl__sdlgpu3_8cpp.html#a82c59b45974ee8890d7baad7f73090a8" title=" " alt="" coords="391,5,599,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="633,44,599,40,599,34,633,38"/>
+<area shape="rect" id="Node000005" href="$imgui__impl__sdlgpu3_8cpp.html#a20f931855e94856f61f45e393e155366" title=" " alt="" coords="111,66,340,91"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="632,63,340,76,340,71,632,58"/>
+<area shape="rect" id="Node000003" href="$imgui__impl__sdlgpu3_8cpp.html#a7aa52502e212cb17787f9ce85f24fdb5" title=" " alt="" coords="108,15,343,41"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="377,29,343,30,343,24,377,24"/>
+<area shape="rect" id="Node000004" href="$external_2imgui_2examples_2example__sdl3__sdlgpu3_2main_8cpp.html#a2c3f6775325c30275d11c6abee2db6a0" title=" " alt="" coords="5,42,60,67"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="120,45,61,54,60,48,119,40"/>
+<area shape="poly" id="edge5_Node000005_Node000004" title=" " alt="" coords="109,67,60,61,60,55,110,62"/>
+</map>

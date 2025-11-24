@@ -1,0 +1,39 @@
+<map id="ImTextureData::GetPitch" name="ImTextureData::GetPitch">
+<area shape="rect" id="Node000001" title=" " alt="" coords="927,119,1108,145"/>
+<area shape="rect" id="Node000002" href="$imgui__draw_8cpp.html#af9bb9baf259d78887086d048324b8657" title=" " alt="" coords="648,5,875,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="983,114,934,87,878,60,844,48,845,43,880,55,937,82,986,110"/>
+<area shape="rect" id="Node000003" href="$imgui__impl__dx10_8cpp.html#a5f74ae54c1f41e2bedec2c058074e35b" title=" " alt="" coords="644,70,879,95"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="937,119,828,98,829,93,938,114"/>
+<area shape="rect" id="Node000006" href="$imgui__impl__dx11_8cpp.html#ad89ca8616114258839701901cef9300c" title=" " alt="" coords="644,119,879,145"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="913,135,879,135,879,129,913,129"/>
+<area shape="rect" id="Node000009" href="$imgui__impl__sdlrenderer2_8cpp.html#ad5d1e6373910cd4b0f60c37771791b9a" title=" " alt="" coords="667,169,856,209"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="947,150,852,172,850,167,946,145"/>
+<area shape="rect" id="Node000014" href="$imgui__impl__sdlrenderer3_8cpp.html#ac13f8bda6b4ccce788c5cd6f9c4dfb07" title=" " alt="" coords="667,291,856,331"/>
+<area shape="poly" id="edge14_Node000001_Node000014" title=" " alt="" coords="988,155,793,293,790,288,985,151"/>
+<area shape="rect" id="Node000004" href="$imgui__impl__dx10_8cpp.html#a36b94daad0a10caa3af4debaf6712226" title=" " alt="" coords="345,70,596,95"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="630,85,596,85,596,80,630,80"/>
+<area shape="rect" id="Node000005" href="$external_2imgui_2examples_2example__win32__directx10_2main_8cpp.html#a2c3f6775325c30275d11c6abee2db6a0" title=" " alt="" coords="175,70,230,95"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="332,85,230,85,230,80,332,80"/>
+<area shape="rect" id="Node000007" href="$imgui__impl__dx11_8cpp.html#ad49984e658afc491c9b16312cf6bdd5b" title=" " alt="" coords="345,119,596,145"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="630,135,596,135,596,129,630,129"/>
+<area shape="rect" id="Node000008" href="$external_2imgui_2examples_2example__sdl2__directx11_2main_8cpp.html#a2c3f6775325c30275d11c6abee2db6a0" title=" " alt="" coords="175,119,230,145"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="332,135,230,135,230,129,332,129"/>
+<area shape="rect" id="Node000010" href="$imgui__impl__sdlrenderer2_8cpp.html#a2b5a2cece3b1ac2d91b6a7c2fe243c2d" title=" " alt="" coords="376,169,565,209"/>
+<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="653,192,566,192,566,187,653,187"/>
+<area shape="rect" id="Node000013" href="$imgui__impl__sdlrenderer2_8cpp.html#a46cb21b97f9bc953952190ad3aedd4b4" title=" " alt="" coords="108,233,297,273"/>
+<area shape="poly" id="edge12_Node000009_Node000013" title=" " alt="" coords="653,215,596,224,439,241,298,251,297,246,438,236,596,219,653,209"/>
+<area shape="rect" id="Node000011" href="$imgui__impl__sdlrenderer2_8cpp.html#a6065b55ab8411fe3b42679aa602670e4" title=" " alt="" coords="108,169,297,209"/>
+<area shape="poly" id="edge10_Node000010_Node000011" title=" " alt="" coords="362,192,298,192,298,187,362,187"/>
+<area shape="rect" id="Node000012" href="$external_2imgui_2examples_2example__sdl2__sdlrenderer2_2main_8cpp.html#a2c3f6775325c30275d11c6abee2db6a0" title=" " alt="" coords="5,209,60,234"/>
+<area shape="poly" id="edge11_Node000011_Node000012" title=" " alt="" coords="95,212,61,219,60,214,94,207"/>
+<area shape="poly" id="edge13_Node000013_Node000012" title=" " alt="" coords="94,236,60,229,61,224,95,230"/>
+<area shape="rect" id="Node000015" href="$imgui__impl__sdlrenderer3_8cpp.html#a99adba137f3166d8449c6872449c54d4" title=" " alt="" coords="376,291,565,331"/>
+<area shape="poly" id="edge15_Node000014_Node000015" title=" " alt="" coords="653,313,566,313,566,308,653,308"/>
+<area shape="rect" id="Node000018" href="$imgui__impl__sdlrenderer3_8cpp.html#a941b90a6e0948e2f1d809783111b840b" title=" " alt="" coords="376,355,565,395"/>
+<area shape="poly" id="edge18_Node000014_Node000018" title=" " alt="" coords="657,336,563,357,561,352,656,331"/>
+<area shape="rect" id="Node000016" href="$imgui__impl__sdlrenderer3_8cpp.html#a6baf78e2e9a58c88c042eae771f5d77a" title=" " alt="" coords="108,297,297,337"/>
+<area shape="poly" id="edge16_Node000015_Node000016" title=" " alt="" coords="362,316,298,318,298,312,362,311"/>
+<area shape="rect" id="Node000017" href="$external_2imgui_2examples_2example__sdl3__sdlrenderer3_2main_8cpp.html#a2c3f6775325c30275d11c6abee2db6a0" title=" " alt="" coords="5,333,60,358"/>
+<area shape="poly" id="edge17_Node000016_Node000017" title=" " alt="" coords="95,338,61,344,60,338,94,333"/>
+<area shape="poly" id="edge19_Node000018_Node000017" title=" " alt="" coords="362,370,60,350,60,344,362,365"/>
+</map>

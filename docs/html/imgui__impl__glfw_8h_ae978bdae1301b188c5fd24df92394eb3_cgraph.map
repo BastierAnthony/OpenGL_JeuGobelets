@@ -1,0 +1,13 @@
+<map id="ImGui_ImplGlfw_WindowFocusCallback" name="ImGui_ImplGlfw_WindowFocusCallback">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,49,228,89"/>
+<area shape="rect" id="Node000002" href="$structImGuiIO.html#a051243815ff6305cdcd3db8f84c2dfef" title=" " alt="" coords="276,31,459,56"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="228,55,262,51,263,57,228,60"/>
+<area shape="rect" id="Node000006" href="$namespaceImGui.html#a3179e560812f878f3961ce803a5d9302" title=" " alt="" coords="314,80,421,105"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="228,77,301,84,300,89,228,82"/>
+<area shape="rect" id="Node000003" href="$structImVector.html#aab5df48e0711a48bd12f3206e08c4108" title=" " alt="" coords="507,31,664,56"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="459,41,493,41,493,46,459,46"/>
+<area shape="rect" id="Node000004" href="$structImVector.html#a3a097635d464b1b70dc7d59996a88b28" title=" " alt="" coords="712,5,901,31"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="664,32,698,28,699,33,665,37"/>
+<area shape="rect" id="Node000005" href="$structImVector.html#a0f14f5736c3372157856eebb67123b75" title=" " alt="" coords="738,55,875,80"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="665,49,725,56,724,61,664,55"/>
+</map>

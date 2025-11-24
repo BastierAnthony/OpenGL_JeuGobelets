@@ -1,0 +1,13 @@
+<map id="ImGui_ImplVulkanH_DestroyFrameSemaphores" name="ImGui_ImplVulkanH_DestroyFrameSemaphores">
+<area shape="rect" id="Node000001" title=" " alt="" coords="636,55,844,95"/>
+<area shape="rect" id="Node000002" href="$imgui__impl__vulkan_8cpp.html#a36de611cc14b43e43b65f37187e9d637" title=" " alt="" coords="384,23,584,63"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="622,63,584,58,584,53,623,58"/>
+<area shape="rect" id="Node000006" href="$imgui__impl__vulkan_8cpp.html#af4d7a2987aecd23a4ea05ae341998f94" title=" " alt="" coords="380,87,588,127"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="623,93,588,97,588,92,622,87"/>
+<area shape="rect" id="Node000003" href="$imgui__impl__vulkan_8cpp.html#ac54bfe52fdbbd558dc461e3552c518c0" title=" " alt="" coords="132,23,332,63"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="370,46,332,46,332,41,370,41"/>
+<area shape="rect" id="Node000004" href="$external_2imgui_2examples_2example__glfw__vulkan_2main_8cpp.html#a2c3f6775325c30275d11c6abee2db6a0" title=" " alt="" coords="17,5,72,31"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="118,31,72,24,72,19,119,25"/>
+<area shape="rect" id="Node000005" href="$external_2imgui_2examples_2example__win32__vulkan_2main_8cpp.html#aa726a6316fd5b9e2520d1c71670ccc16" title=" " alt="" coords="5,55,84,80"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="119,61,84,65,84,60,118,55"/>
+</map>

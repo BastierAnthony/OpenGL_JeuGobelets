@@ -1,0 +1,11 @@
+<map id="ImGui::FocusItem" name="ImGui::FocusItem">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,70,141,95"/>
+<area shape="rect" id="Node000002" href="$namespaceImGui.html#ad71eb039682bb8e3bb950c67eeec4ed8" title=" " alt="" coords="189,5,425,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="125,67,211,46,213,51,127,73"/>
+<area shape="rect" id="Node000003" href="$namespaceImGui.html#aaab3763774b822dca0070fa76924d3ef" title=" " alt="" coords="192,70,423,95"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="142,80,178,80,178,85,142,85"/>
+<area shape="rect" id="Node000005" href="$namespaceImGui.html#aa422c756f467e650d67b4fb1b74ff5a1" title=" " alt="" coords="223,119,391,145"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="135,93,233,114,232,119,134,98"/>
+<area shape="rect" id="Node000004" href="$structImGuiNavItemData.html#a9da855d3d6ce1467b62ca21fbc0a4f09" title=" " alt="" coords="473,70,664,95"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="423,80,460,80,460,85,423,85"/>
+</map>

@@ -1,0 +1,15 @@
+<map id="ImFontAtlasAddDrawListSharedData" name="ImFontAtlasAddDrawListSharedData">
+<area shape="rect" id="Node000001" title=" " alt="" coords="876,55,1135,80"/>
+<area shape="rect" id="Node000002" href="$namespaceImGui.html#a21ad0b3ea5dd69aa3969b7ad9732a6e1" title=" " alt="" coords="644,55,828,80"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="862,70,828,70,828,65,862,65"/>
+<area shape="rect" id="Node000003" href="$namespaceImGui.html#a1a611da38fae18a3d1dafcb3228259da" title=" " alt="" coords="471,55,596,80"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="630,70,597,70,597,65,630,65"/>
+<area shape="rect" id="Node000004" href="$namespaceImGui.html#a4ff6c9ad05a0eba37ce1b5ff1607810a" title=" " alt="" coords="260,55,423,80"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="457,70,423,70,423,65,457,65"/>
+<area shape="rect" id="Node000005" href="$external_2imgui_2examples_2example__glut__opengl2_2main_8cpp.html#a3c04138a5bfe5d72780bb7e82a18e627" title=" " alt="" coords="81,5,136,31"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="267,54,136,26,137,21,268,49"/>
+<area shape="rect" id="Node000006" href="$external_2imgui_2examples_2example__allegro5_2main_8cpp.html#a2c3f6775325c30275d11c6abee2db6a0" title=" " alt="" coords="81,55,136,80"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="246,70,137,70,137,65,246,65"/>
+<area shape="rect" id="Node000007" href="$classUserInterface.html#a0225baaf5ef2a6c8374991f4037c679a" title=" " alt="" coords="5,104,212,129"/>
+<area shape="poly" id="edge6_Node000004_Node000007" title=" " alt="" coords="268,85,170,107,169,101,267,80"/>
+</map>

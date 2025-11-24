@@ -1,0 +1,9 @@
+<map id="ImGui_ImplWGPU_UpdateTexture" name="ImGui_ImplWGPU_UpdateTexture">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,55,245,80"/>
+<area shape="rect" id="Node000002" href="$structImTextureData.html#ae7e2edcf13504e8c6de654c5e4127d3b" title=" " alt="" coords="293,5,495,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="195,52,310,31,311,36,196,57"/>
+<area shape="rect" id="Node000003" href="$structImTextureData.html#a95ba3b442e17cc2a7c9ab4b538011005" title=" " alt="" coords="300,55,488,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="246,65,286,65,286,70,246,70"/>
+<area shape="rect" id="Node000004" href="$structImTextureData.html#ab8d44d2241e397f28649e6cc606da1ec" title=" " alt="" coords="303,104,485,129"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="196,77,311,99,310,104,195,83"/>
+</map>

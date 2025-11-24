@@ -1,0 +1,8 @@
+<map id="ImGui::FindWindowSettingsByID" name="ImGui::FindWindowSettingsByID">
+<area shape="rect" id="Node000001" title=" " alt="" coords="511,5,743,31"/>
+<area shape="rect" id="Node000002" href="$namespaceImGui.html#ac5eec1531ae03a6dc4a90514e1c1afd6" title=" " alt="" coords="5,5,213,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="497,17,463,17,261,17,214,18,214,12,261,11,463,11,497,12"/>
+<area shape="rect" id="Node000003" href="$namespaceImGui.html#aa3791d9fe372fb96ae9672c88070385a" title=" " alt="" coords="261,26,463,66"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="497,34,463,38,463,33,497,29"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="248,36,213,32,214,27,248,31"/>
+</map>

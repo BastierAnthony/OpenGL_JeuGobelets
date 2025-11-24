@@ -1,0 +1,15 @@
+<map id="ImGuiKeyRoutingTable::Clear" name="ImGuiKeyRoutingTable::Clear">
+<area shape="rect" id="Node000001" title=" " alt="" coords="715,35,884,75"/>
+<area shape="rect" id="Node000002" href="$structImGuiKeyRoutingTable.html#a5c2c9adf9d1e9e8741d2f0f9334b7664" title=" " alt="" coords="489,5,667,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="700,44,667,40,667,34,701,39"/>
+<area shape="rect" id="Node000003" href="$namespaceImGui.html#aeba34069558d4fbcf734a9c92ce3b773" title=" " alt="" coords="511,70,645,95"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="701,70,645,77,644,72,700,65"/>
+<area shape="rect" id="Node000004" href="$namespaceImGui.html#ab9132deece575023170cd8e681d0581d" title=" " alt="" coords="271,70,441,95"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="497,85,441,85,441,80,497,80"/>
+<area shape="rect" id="Node000005" href="$external_2imgui_2examples_2example__glut__opengl2_2main_8cpp.html#a3c04138a5bfe5d72780bb7e82a18e627" title=" " alt="" coords="87,21,141,46"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="279,70,141,41,142,36,280,65"/>
+<area shape="rect" id="Node000006" href="$external_2imgui_2examples_2example__allegro5_2main_8cpp.html#a2c3f6775325c30275d11c6abee2db6a0" title=" " alt="" coords="87,70,141,95"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="257,85,142,85,142,80,257,80"/>
+<area shape="rect" id="Node000007" href="$classUserInterface.html#ae588b2ff1711a016dd4c6fc5002c0841" title=" " alt="" coords="5,119,223,145"/>
+<area shape="poly" id="edge6_Node000004_Node000007" title=" " alt="" coords="280,101,178,122,177,117,279,96"/>
+</map>

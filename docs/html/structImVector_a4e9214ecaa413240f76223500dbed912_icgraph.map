@@ -1,0 +1,38 @@
+<map id="ImVector::find_erase" name="ImVector::find_erase">
+<area shape="rect" id="Node000001" title=" " alt="" coords="1591,103,1745,129"/>
+<area shape="rect" id="Node000002" href="$imgui__draw_8cpp.html#a01f50a0915e094baaa8b883f05e74946" title=" " alt="" coords="1330,13,1541,53"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1617,101,1492,56,1494,51,1619,96"/>
+<area shape="rect" id="Node000003" href="$namespaceImGui.html#a260109a6a48e073938eadd3325791e2a" title=" " alt="" coords="1081,38,1280,63"/>
+<area shape="poly" id="edge19_Node000001_Node000003" title=" " alt="" coords="1577,106,1276,66,1276,61,1577,101"/>
+<area shape="rect" id="Node000009" href="$structImFontAtlas.html#a71526ed4eb1d42e53a1335e84c779268" title=" " alt="" coords="1340,129,1531,154"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="1577,128,1531,133,1531,128,1576,123"/>
+<area shape="rect" id="Node000016" href="$namespaceImGui.html#a21f5b1868e4d85e94430fab8c978ca8b" title=" " alt="" coords="1328,178,1543,203"/>
+<area shape="poly" id="edge20_Node000001_Node000016" title=" " alt="" coords="1628,137,1543,169,1502,180,1500,175,1542,164,1626,132"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="1316,44,1280,46,1280,41,1316,39"/>
+<area shape="rect" id="Node000004" href="$namespaceImGui.html#aeba34069558d4fbcf734a9c92ce3b773" title=" " alt="" coords="884,38,1017,63"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="1067,53,1018,53,1018,48,1067,48"/>
+<area shape="rect" id="Node000005" href="$namespaceImGui.html#ab9132deece575023170cd8e681d0581d" title=" " alt="" coords="385,38,556,63"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="871,53,556,53,556,48,871,48"/>
+<area shape="rect" id="Node000006" href="$external_2imgui_2examples_2example__glut__opengl2_2main_8cpp.html#a3c04138a5bfe5d72780bb7e82a18e627" title=" " alt="" coords="5,74,60,99"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="417,37,353,22,275,11,191,10,149,17,109,28,90,37,73,49,46,76,43,72,69,45,87,32,107,23,148,11,190,5,275,5,354,16,418,31"/>
+<area shape="rect" id="Node000007" href="$external_2imgui_2examples_2example__allegro5_2main_8cpp.html#a2c3f6775325c30275d11c6abee2db6a0" title=" " alt="" coords="189,87,244,113"/>
+<area shape="poly" id="edge6_Node000005_Node000007" title=" " alt="" coords="392,68,245,97,244,92,391,63"/>
+<area shape="rect" id="Node000008" href="$classUserInterface.html#ae588b2ff1711a016dd4c6fc5002c0841" title=" " alt="" coords="108,38,325,63"/>
+<area shape="poly" id="edge7_Node000005_Node000008" title=" " alt="" coords="372,53,326,53,326,48,372,48"/>
+<area shape="rect" id="Node000010" href="$namespaceImGui.html#ae0207d60728f7e6a47dbcd1d7d84e3cb" title=" " alt="" coords="1094,129,1267,154"/>
+<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="1326,144,1267,144,1267,139,1326,139"/>
+<area shape="rect" id="Node000011" href="$namespaceImGui.html#acab51ec2b39577845309f24535381038" title=" " alt="" coords="868,129,1033,154"/>
+<area shape="poly" id="edge10_Node000010_Node000011" title=" " alt="" coords="1080,144,1034,144,1034,139,1080,139"/>
+<area shape="rect" id="Node000012" href="$namespaceImGui.html#afe7a28c6eb52fff3cc27d5a698fea4ff" title=" " alt="" coords="616,105,820,130"/>
+<area shape="poly" id="edge11_Node000011_Node000012" title=" " alt="" coords="854,134,820,130,820,125,854,129"/>
+<area shape="rect" id="Node000015" href="$namespaceImGui.html#ab2eb3dec78d054fe3feab1c091ec5de5" title=" " alt="" coords="631,154,805,179"/>
+<area shape="poly" id="edge17_Node000011_Node000015" title=" " alt="" coords="854,154,806,160,805,154,854,149"/>
+<area shape="rect" id="Node000013" href="$namespaceImGui.html#af95643a0ce4893b9e57c12991922fb18" title=" " alt="" coords="373,130,568,155"/>
+<area shape="poly" id="edge12_Node000012_Node000013" title=" " alt="" coords="603,132,569,135,568,130,602,126"/>
+<area shape="poly" id="edge13_Node000013_Node000007" title=" " alt="" coords="381,130,244,107,244,102,382,125"/>
+<area shape="rect" id="Node000014" href="$external_2imgui_2examples_2example__glut__opengl2_2main_8cpp.html#a4c41f1a1f60dcb4882836741b9206efc" title=" " alt="" coords="159,161,274,186"/>
+<area shape="poly" id="edge14_Node000013_Node000014" title=" " alt="" coords="360,159,274,169,274,164,359,153"/>
+<area shape="poly" id="edge15_Node000014_Node000006" title=" " alt="" coords="173,157,107,126,57,102,60,97,109,121,176,152"/>
+<area shape="poly" id="edge16_Node000014_Node000014" title=" " alt="" coords="249,150,240,142,217,139,197,141,187,146,185,151,190,159,186,162,180,152,183,142,196,136,217,134,242,137,253,146"/>
+<area shape="poly" id="edge18_Node000015_Node000013" title=" " alt="" coords="617,159,568,155,569,149,617,154"/>
+</map>

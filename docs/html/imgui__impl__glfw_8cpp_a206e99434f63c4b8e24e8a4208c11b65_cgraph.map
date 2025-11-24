@@ -1,0 +1,7 @@
+<map id="ImGui_ImplGlfw_NewFrame" name="ImGui_ImplGlfw_NewFrame">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,31,208,56"/>
+<area shape="rect" id="Node000002" href="$namespaceImGui.html#a3179e560812f878f3961ce803a5d9302" title=" " alt="" coords="256,5,363,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="208,28,242,24,243,29,209,33"/>
+<area shape="rect" id="Node000003" href="$group__input.html#ga03d4a1039b8662c71eeb40beea8cb622" title="Returns the value of the GLFW timer." alt="" coords="257,55,362,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="209,53,243,57,242,62,208,58"/>
+</map>

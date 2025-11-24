@@ -1,0 +1,15 @@
+<map id="ExampleAppConsole::AddLog" name="ExampleAppConsole::AddLog">
+<area shape="rect" id="Node000001" title=" " alt="" coords="676,59,840,99"/>
+<area shape="rect" id="Node000002" href="$structExampleAppConsole.html#a0518a09c7e8648dd52c7c06df19ac17a" title=" " alt="" coords="5,88,204,113"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="712,54,672,35,627,20,557,10,485,9,413,16,344,27,222,60,137,90,135,85,220,55,342,22,412,10,484,4,557,5,629,15,674,30,714,50"/>
+<area shape="rect" id="Node000003" href="$structExampleAppConsole.html#a405521e6aa8f97954b67315baf8d6147" title=" " alt="" coords="464,30,628,70"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="662,68,628,64,628,58,663,63"/>
+<area shape="rect" id="Node000004" href="$structExampleAppConsole.html#aa1e8bf1f3795cbc41597e1ff081c6589" title=" " alt="" coords="252,80,416,120"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="663,86,416,99,416,94,662,81"/>
+<area shape="rect" id="Node000005" href="$structExampleAppConsole.html#a0bc85c5dd2bef56ae1a64697be00ec87" title=" " alt="" coords="464,144,628,184"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="696,107,597,147,595,142,694,102"/>
+<area shape="poly" id="edge4_Node000004_Node000002" title=" " alt="" coords="238,103,204,103,204,98,238,98"/>
+<area shape="rect" id="Node000006" href="$structExampleAppConsole.html#a394debe3cbf3cfd93b9bfd2835a4fdec" title=" " alt="" coords="252,144,416,184"/>
+<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="450,167,416,167,416,162,450,162"/>
+<area shape="poly" id="edge7_Node000006_Node000002" title=" " alt="" coords="248,143,150,116,152,110,249,138"/>
+</map>

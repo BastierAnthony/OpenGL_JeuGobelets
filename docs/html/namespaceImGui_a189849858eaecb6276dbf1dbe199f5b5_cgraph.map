@@ -1,0 +1,12 @@
+<map id="ImGui::IsKeyChordPressed" name="ImGui::IsKeyChordPressed">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,70,199,95"/>
+<area shape="rect" id="Node000002" href="$namespaceImGui.html#ad540a8f07e5834f77f76a84626cdc70e" title=" " alt="" coords="247,5,463,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="158,67,252,46,254,51,159,73"/>
+<area shape="rect" id="Node000003" href="$namespaceImGui.html#a4fcbe32801dbb31c46d9f205574912e0" title=" " alt="" coords="271,70,438,95"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="199,80,257,80,257,85,199,85"/>
+<area shape="rect" id="Node000005" href="$namespaceImGui.html#a477c2ef31c9641b158d78879780bd108" title=" " alt="" coords="277,143,432,169"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="148,93,298,137,296,142,146,98"/>
+<area shape="rect" id="Node000004" href="$namespaceImGui.html#ab719db4cf0a025cee6f532343815f1c4" title=" " alt="" coords="511,70,659,95"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="438,80,497,80,497,85,438,85"/>
+<area shape="poly" id="edge5_Node000005_Node000005" title=" " alt="" coords="317,145,309,135,313,125,329,119,355,117,387,121,399,130,396,134,385,125,355,122,330,124,317,129,314,134,321,141"/>
+</map>

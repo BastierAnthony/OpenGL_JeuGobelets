@@ -1,0 +1,16 @@
+<map id="ImGui::SliderInt" name="ImGui::SliderInt">
+<area shape="rect" id="Node000001" title=" " alt="" coords="736,42,859,67"/>
+<area shape="rect" id="Node000002" href="$structExampleAssetsBrowser.html#a2b36e1f9b7d764e547611baa4c7fd8d1" title=" " alt="" coords="513,5,688,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="722,46,688,41,689,36,723,41"/>
+<area shape="rect" id="Node000003" href="$namespaceImGui.html#a7bd295da4be19bab98262c76fcaeb4fb" title=" " alt="" coords="529,70,672,95"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="723,68,673,75,672,70,722,63"/>
+<area shape="rect" id="Node000004" href="$namespaceImGui.html#af95643a0ce4893b9e57c12991922fb18" title=" " alt="" coords="271,70,465,95"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="516,85,465,85,465,80,516,80"/>
+<area shape="rect" id="Node000005" href="$external_2imgui_2examples_2example__allegro5_2main_8cpp.html#a2c3f6775325c30275d11c6abee2db6a0" title=" " alt="" coords="138,33,193,58"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="285,70,193,53,194,48,285,65"/>
+<area shape="rect" id="Node000006" href="$external_2imgui_2examples_2example__glut__opengl2_2main_8cpp.html#a4c41f1a1f60dcb4882836741b9206efc" title=" " alt="" coords="108,106,223,131"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="283,100,223,111,222,106,283,95"/>
+<area shape="poly" id="edge7_Node000006_Node000006" title=" " alt="" coords="187,95,181,87,165,85,152,87,145,91,144,97,148,105,143,107,138,98,141,88,150,82,165,79,183,83,191,91"/>
+<area shape="rect" id="Node000007" href="$external_2imgui_2examples_2example__glut__opengl2_2main_8cpp.html#a3c04138a5bfe5d72780bb7e82a18e627" title=" " alt="" coords="5,106,60,131"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="94,121,60,121,60,116,94,116"/>
+</map>

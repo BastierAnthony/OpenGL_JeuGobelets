@@ -1,0 +1,11 @@
+<map id="ImGuiIO::AddInputCharactersUTF8" name="ImGuiIO::AddInputCharactersUTF8">
+<area shape="rect" id="Node000001" title=" " alt="" coords="380,31,625,56"/>
+<area shape="rect" id="Node000002" href="$imgui__impl__sdl2_8cpp.html#af02f4ad765d4f65b334eb14a4065f8eb" title=" " alt="" coords="108,5,332,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="366,34,332,31,332,25,367,28"/>
+<area shape="rect" id="Node000004" href="$imgui__impl__sdl3_8cpp.html#a58595dc275ecf083f3b6c1c576f1ecd4" title=" " alt="" coords="108,55,332,80"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="367,58,332,60,332,55,366,52"/>
+<area shape="rect" id="Node000003" href="$external_2imgui_2examples_2example__sdl2__directx11_2main_8cpp.html#a2c3f6775325c30275d11c6abee2db6a0" title=" " alt="" coords="5,5,60,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="94,21,60,21,60,15,94,15"/>
+<area shape="rect" id="Node000005" href="$external_2imgui_2examples_2example__sdl3__directx11_2main_8cpp.html#a2c3f6775325c30275d11c6abee2db6a0" title=" " alt="" coords="5,55,60,80"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="94,70,60,70,60,65,94,65"/>
+</map>

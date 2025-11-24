@@ -1,0 +1,9 @@
+<map id="Texture::Texture" name="Texture::Texture">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,55,132,80"/>
+<area shape="rect" id="Node000002" href="$stb__image_8h.html#ad3e11bb44412a7ba348acfbad09caacb" title=" " alt="" coords="201,5,327,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="119,52,199,32,200,37,120,57"/>
+<area shape="rect" id="Node000003" href="$stb__image_8h.html#ad3fc296ba0778df0a8094e20da82deab" title=" " alt="" coords="223,55,305,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="132,65,210,65,210,70,132,70"/>
+<area shape="rect" id="Node000004" href="$stb__image_8h.html#ab89c177fc52f1bb2dc1c05e48129a0a4" title=" " alt="" coords="180,105,348,145"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="114,78,183,98,182,103,112,83"/>
+</map>

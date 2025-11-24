@@ -1,0 +1,36 @@
+<map id="ImGuiIO::AddMouseButtonEvent" name="ImGuiIO::AddMouseButtonEvent">
+<area shape="rect" id="Node000001" title=" " alt="" coords="853,198,1084,223"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="1022,190,1020,185,1011,181,969,177,937,179,919,184,916,189,925,196,921,200,911,190,916,180,936,173,969,171,1012,176,1023,181,1027,188"/>
+<area shape="rect" id="Node000002" href="$imgui__impl__allegro5_8cpp.html#a33e63231523cf294f97d6ae6759e52ca" title=" " alt="" coords="595,5,746,45"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="947,189,888,124,848,89,804,60,776,47,745,38,747,33,777,42,807,55,851,85,892,120,951,185"/>
+<area shape="rect" id="Node000004" href="$imgui__impl__android_8cpp.html#a154e1a8b412c4d94c568b4cc6b7d5ab6" title=" " alt="" coords="571,69,771,109"/>
+<area shape="poly" id="edge4_Node000001_Node000004" title=" " alt="" coords="935,193,876,158,804,124,768,112,770,107,806,119,878,153,938,188"/>
+<area shape="rect" id="Node000005" href="$imgui__impl__glfw_8cpp.html#a075e351f00b5c13086cacb05b5b6ee08" title=" " alt="" coords="561,133,780,173"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="888,198,775,176,776,171,889,193"/>
+<area shape="rect" id="Node000007" href="$imgui__impl__glut_8cpp.html#a59658878376dcb4b05802fa6016726c7" title=" " alt="" coords="565,198,777,223"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="839,213,777,213,777,208,839,208"/>
+<area shape="rect" id="Node000010" href="$imgui__impl__sdl2_8cpp.html#af02f4ad765d4f65b334eb14a4065f8eb" title=" " alt="" coords="559,247,783,273"/>
+<area shape="poly" id="edge10_Node000001_Node000010" title=" " alt="" coords="879,228,749,250,748,245,878,223"/>
+<area shape="rect" id="Node000012" href="$imgui__impl__sdl3_8cpp.html#a58595dc275ecf083f3b6c1c576f1ecd4" title=" " alt="" coords="559,297,783,322"/>
+<area shape="poly" id="edge12_Node000001_Node000012" title=" " alt="" coords="933,232,875,260,806,287,756,299,755,294,805,281,873,255,931,227"/>
+<area shape="rect" id="Node000014" href="$imgui__impl__win32_8cpp.html#a7038e1f34a0be8f5b6023a08973f4431" title=" " alt="" coords="536,346,805,371"/>
+<area shape="poly" id="edge14_Node000001_Node000014" title=" " alt="" coords="947,235,887,287,848,315,806,337,773,348,772,343,804,332,845,310,884,283,944,231"/>
+<area shape="rect" id="Node000003" href="$external_2imgui_2examples_2example__allegro5_2main_8cpp.html#a2c3f6775325c30275d11c6abee2db6a0" title=" " alt="" coords="334,13,389,38"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="581,28,389,28,389,23,581,23"/>
+<area shape="rect" id="Node000006" href="$imgui__impl__glfw_8cpp.html#a6fe1ba0e49c2da76f4f28856bc8511fb" title=" " alt="" coords="243,141,479,166"/>
+<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="547,156,480,156,480,151,547,151"/>
+<area shape="rect" id="Node000008" href="$imgui__impl__glut_8cpp.html#a0d66adf366e94cf8ad8cd585bafb1eb6" title=" " alt="" coords="253,198,469,223"/>
+<area shape="poly" id="edge8_Node000007_Node000008" title=" " alt="" coords="551,213,469,213,469,208,551,208"/>
+<area shape="rect" id="Node000009" href="$external_2imgui_2examples_2example__glut__opengl2_2main_8cpp.html#a3c04138a5bfe5d72780bb7e82a18e627" title=" " alt="" coords="120,198,175,223"/>
+<area shape="poly" id="edge9_Node000008_Node000009" title=" " alt="" coords="240,213,175,213,175,208,240,208"/>
+<area shape="rect" id="Node000011" href="$external_2imgui_2examples_2example__sdl2__directx11_2main_8cpp.html#a2c3f6775325c30275d11c6abee2db6a0" title=" " alt="" coords="334,247,389,273"/>
+<area shape="poly" id="edge11_Node000010_Node000011" title=" " alt="" coords="545,263,389,263,389,257,545,257"/>
+<area shape="rect" id="Node000013" href="$external_2imgui_2examples_2example__sdl3__directx11_2main_8cpp.html#a2c3f6775325c30275d11c6abee2db6a0" title=" " alt="" coords="334,297,389,322"/>
+<area shape="poly" id="edge13_Node000012_Node000013" title=" " alt="" coords="545,312,389,312,389,307,545,307"/>
+<area shape="rect" id="Node000015" href="$imgui__impl__win32_8cpp.html#a87a3f9652a75339308cf5fd5699ef1fd" title=" " alt="" coords="235,346,488,371"/>
+<area shape="poly" id="edge15_Node000014_Node000015" title=" " alt="" coords="522,361,488,361,488,356,522,356"/>
+<area shape="rect" id="Node000016" href="$external_2imgui_2examples_2example__win32__directx10_2main_8cpp.html#aa726a6316fd5b9e2520d1c71670ccc16" title=" " alt="" coords="108,346,187,371"/>
+<area shape="poly" id="edge16_Node000015_Node000016" title=" " alt="" coords="221,361,187,361,187,356,221,356"/>
+<area shape="rect" id="Node000017" href="$external_2imgui_2examples_2example__win32__directx10_2main_8cpp.html#a2c3f6775325c30275d11c6abee2db6a0" title=" " alt="" coords="5,346,60,371"/>
+<area shape="poly" id="edge17_Node000016_Node000017" title=" " alt="" coords="94,361,60,361,60,356,94,356"/>
+</map>

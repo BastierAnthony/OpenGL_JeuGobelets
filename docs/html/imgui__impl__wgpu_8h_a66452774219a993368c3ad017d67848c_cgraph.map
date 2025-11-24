@@ -1,0 +1,9 @@
+<map id="ImGui_ImplWGPU_NewFrame" name="ImGui_ImplWGPU_NewFrame">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,13,220,38"/>
+<area shape="rect" id="Node000002" href="$imgui__impl__wgpu_8cpp.html#a4941bcea97e47a925b9ebdc19aa73958" title=" " alt="" coords="268,5,501,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="220,23,254,23,254,28,220,28"/>
+<area shape="rect" id="Node000003" href="$imgui__impl__wgpu_8cpp.html#a44a6cbee61d0ab0de2dce020cb12437a" title=" " alt="" coords="549,5,760,45"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="502,23,536,23,536,28,502,28"/>
+<area shape="rect" id="Node000004" href="$namespaceImGui.html#a3edc2b6129cbf1e8d247c6d03c344065" title=" " alt="" coords="808,13,971,38"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="760,23,794,23,794,28,760,28"/>
+</map>

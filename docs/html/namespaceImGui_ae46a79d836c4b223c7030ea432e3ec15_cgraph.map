@@ -1,0 +1,20 @@
+<map id="ImGui::NavInitWindow" name="ImGui::NavInitWindow">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,55,173,80"/>
+<area shape="rect" id="Node000002" href="$namespaceImGui.html#ada2736a9b034b93ba877f46577bc5e8b" title=" " alt="" coords="400,29,592,55"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="173,59,386,46,386,51,174,65"/>
+<area shape="rect" id="Node000007" href="$namespaceImGui.html#a101d94ec7f8e0a219bbaee58558316eb" title=" " alt="" coords="221,80,352,105"/>
+<area shape="poly" id="edge8_Node000001_Node000007" title=" " alt="" coords="174,76,208,80,208,85,173,81"/>
+<area shape="rect" id="Node000003" href="$structImVector.html#aab5df48e0711a48bd12f3206e08c4108" title=" " alt="" coords="640,5,797,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="592,29,626,25,627,31,593,34"/>
+<area shape="rect" id="Node000006" href="$structImVector.html#ac371dd62e56ae486b1a5038cf07eee56" title=" " alt="" coords="655,55,782,80"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="593,50,642,56,641,61,592,56"/>
+<area shape="rect" id="Node000004" href="$structImVector.html#a3a097635d464b1b70dc7d59996a88b28" title=" " alt="" coords="845,5,1035,31"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="798,15,832,15,832,21,798,21"/>
+<area shape="rect" id="Node000005" href="$structImVector.html#a0f14f5736c3372157856eebb67123b75" title=" " alt="" coords="871,55,1009,80"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="777,28,869,49,868,54,776,33"/>
+<area shape="poly" id="edge6_Node000006_Node000004" title=" " alt="" coords="776,52,868,31,869,36,777,57"/>
+<area shape="poly" id="edge7_Node000006_Node000005" title=" " alt="" coords="782,65,857,65,857,70,782,70"/>
+<area shape="poly" id="edge10_Node000007_Node000002" title=" " alt="" coords="340,77,429,55,430,61,341,82"/>
+<area shape="rect" id="Node000008" href="$namespaceImGui.html#a16348f6e2db5310142fff74eeb315929" title=" " alt="" coords="401,79,591,119"/>
+<area shape="poly" id="edge9_Node000007_Node000008" title=" " alt="" coords="352,92,388,93,388,99,352,97"/>
+</map>

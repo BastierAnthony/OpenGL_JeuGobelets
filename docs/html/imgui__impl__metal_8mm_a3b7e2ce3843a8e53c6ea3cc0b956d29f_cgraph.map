@@ -1,0 +1,12 @@
+<map id="ImGui_ImplMetal_Shutdown" name="ImGui_ImplMetal_Shutdown">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,95,211,121"/>
+<area shape="rect" id="Node000002" href="$structImGuiPlatformIO.html#a247d3ac162fe458a4ccf246a2eada923" title=" " alt="" coords="261,5,493,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="144,93,258,55,286,47,287,52,259,60,146,98"/>
+<area shape="rect" id="Node000003" href="$namespaceImGui.html#a3179e560812f878f3961ce803a5d9302" title=" " alt="" coords="324,70,431,95"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="211,96,310,86,311,92,211,101"/>
+<area shape="rect" id="Node000004" href="$namespaceImGui.html#a3edc2b6129cbf1e8d247c6d03c344065" title=" " alt="" coords="544,150,707,175"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="211,116,530,150,530,155,211,121"/>
+<area shape="rect" id="Node000005" href="$imgui__impl__metal_8mm.html#ada447693098dd0c55a2c00f0676f4749" title=" " alt="" coords="259,171,496,211"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="151,118,299,164,297,169,150,123"/>
+<area shape="poly" id="edge5_Node000005_Node000004" title=" " alt="" coords="496,175,530,171,531,176,497,180"/>
+</map>

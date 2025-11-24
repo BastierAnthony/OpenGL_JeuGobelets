@@ -1,0 +1,10 @@
+var searchData=
+[
+  ['waitfornextframecontext_0',['WaitForNextFrameContext',['../external_2imgui_2examples_2example__win32__directx12_2main_8cpp.html#abd9eb3173731991f84801b2c136a4dfc',1,'main.cpp']]],
+  ['waitforpendingoperations_1',['WaitForPendingOperations',['../external_2imgui_2examples_2example__win32__directx12_2main_8cpp.html#a7630a580a6efc6e424007a51bfdeba1f',1,'main.cpp']]],
+  ['windowposabstorel_2',['WindowPosAbsToRel',['../namespaceImGui.html#a2ea45df28efe42db27071f5621cb792a',1,'ImGui']]],
+  ['windowposreltoabs_3',['WindowPosRelToAbs',['../namespaceImGui.html#a7e0c722c925ab942261618abd18b1dc9',1,'ImGui']]],
+  ['windowrectabstorel_4',['WindowRectAbsToRel',['../namespaceImGui.html#a06d8e9fae450c785dc8f61f6e03462a7',1,'ImGui']]],
+  ['windowrectreltoabs_5',['WindowRectRelToAbs',['../namespaceImGui.html#a10d8f47027c5bea2da6d5792ada70a7f',1,'ImGui']]],
+  ['wndproc_6',['wndproc',['../external_2imgui_2examples_2example__win32__directx10_2main_8cpp.html#aa726a6316fd5b9e2520d1c71670ccc16',1,'WndProc(HWND hWnd, UINT msg, WPARAM wParam, LPARAM lParam):&#160;main.cpp'],['../external_2imgui_2examples_2example__win32__directx11_2main_8cpp.html#aa726a6316fd5b9e2520d1c71670ccc16',1,'WndProc(HWND hWnd, UINT msg, WPARAM wParam, LPARAM lParam):&#160;main.cpp'],['../external_2imgui_2examples_2example__win32__directx12_2main_8cpp.html#aa726a6316fd5b9e2520d1c71670ccc16',1,'WndProc(HWND hWnd, UINT msg, WPARAM wParam, LPARAM lParam):&#160;main.cpp'],['../external_2imgui_2examples_2example__win32__directx9_2main_8cpp.html#aa726a6316fd5b9e2520d1c71670ccc16',1,'WndProc(HWND hWnd, UINT msg, WPARAM wParam, LPARAM lParam):&#160;main.cpp'],['../external_2imgui_2examples_2example__win32__opengl3_2main_8cpp.html#aa726a6316fd5b9e2520d1c71670ccc16',1,'WndProc(HWND hWnd, UINT msg, WPARAM wParam, LPARAM lParam):&#160;main.cpp'],['../external_2imgui_2examples_2example__win32__vulkan_2main_8cpp.html#aa726a6316fd5b9e2520d1c71670ccc16',1,'WndProc(HWND hWnd, UINT msg, WPARAM wParam, LPARAM lParam):&#160;main.cpp']]]
+];

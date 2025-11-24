@@ -1,0 +1,15 @@
+<map id="ImGui::AlignTextToFramePadding" name="ImGui::AlignTextToFramePadding">
+<area shape="rect" id="Node000001" title=" " alt="" coords="495,55,729,80"/>
+<area shape="rect" id="Node000002" href="$namespaceImGui.html#a2f37c541760a39c189ebdd86c15b60d9" title=" " alt="" coords="271,5,425,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="529,55,416,33,417,28,530,49"/>
+<area shape="rect" id="Node000004" href="$namespaceImGui.html#a4852dff802922163fc747e2e0df5b88f" title=" " alt="" coords="266,55,430,80"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="481,70,430,70,430,65,481,65"/>
+<area shape="rect" id="Node000007" href="$structExampleAppPropertyEditor.html#adfdfd135c8e210849d5ecbe4d4969813" title=" " alt="" coords="249,105,447,145"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="540,86,441,107,440,102,539,80"/>
+<area shape="rect" id="Node000003" href="$namespaceImGui.html#a94c78076bd40ff548ecd124f95af8710" title=" " alt="" coords="45,5,162,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="256,21,162,21,162,15,256,15"/>
+<area shape="rect" id="Node000005" href="$namespaceImGui.html#a55cb9cfb9865204ac6fb21c965784f78" title=" " alt="" coords="5,55,201,80"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="252,70,201,70,201,65,252,65"/>
+<area shape="rect" id="Node000006" href="$structExampleAssetsBrowser.html#a2b36e1f9b7d764e547611baa4c7fd8d1" title=" " alt="" coords="16,105,191,145"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="280,86,190,107,189,102,279,81"/>
+</map>

@@ -1,0 +1,11 @@
+<map id="ImGui::TableSettingsCreate" name="ImGui::TableSettingsCreate">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,31,204,56"/>
+<area shape="rect" id="Node000002" href="$structImChunkStream.html#a29ced7ee3e9a2ae8123a92b110b4b0bd" title=" " alt="" coords="252,23,419,63"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="204,41,238,41,238,46,204,46"/>
+<area shape="rect" id="Node000003" href="$structImVector.html#ac371dd62e56ae486b1a5038cf07eee56" title=" " alt="" coords="467,31,593,56"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="419,41,453,41,453,46,419,46"/>
+<area shape="rect" id="Node000004" href="$structImVector.html#a3a097635d464b1b70dc7d59996a88b28" title=" " alt="" coords="641,5,831,31"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="593,33,627,29,628,34,594,38"/>
+<area shape="rect" id="Node000005" href="$structImVector.html#a0f14f5736c3372157856eebb67123b75" title=" " alt="" coords="667,55,805,80"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="594,48,654,55,653,60,593,53"/>
+</map>

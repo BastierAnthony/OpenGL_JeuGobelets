@@ -1,0 +1,11 @@
+<map id="ImGuiViewportP::CalcWorkRectSize" name="ImGuiViewportP::CalcWorkRectSize">
+<area shape="rect" id="Node000001" title=" " alt="" coords="804,35,1000,75"/>
+<area shape="rect" id="Node000002" href="$structImGuiViewportP.html#a86bd0e71fac71355b11d49d2ba182009" title=" " alt="" coords="539,5,729,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="790,45,729,38,730,33,790,40"/>
+<area shape="rect" id="Node000005" href="$structImGuiViewportP.html#a00cd6261263e9637c819908d93580e0c" title=" " alt="" coords="512,70,756,95"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="791,69,756,73,755,67,790,64"/>
+<area shape="rect" id="Node000003" href="$namespaceImGui.html#a4216382dd5ad6c17e183f9f894db2e15" title=" " alt="" coords="249,13,464,38"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="525,28,464,28,464,23,525,23"/>
+<area shape="rect" id="Node000004" href="$namespaceImGui.html#a55cb9cfb9865204ac6fb21c965784f78" title=" " alt="" coords="5,13,201,38"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="236,28,202,28,202,23,236,23"/>
+</map>

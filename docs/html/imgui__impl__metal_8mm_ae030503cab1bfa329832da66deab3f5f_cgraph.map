@@ -1,0 +1,15 @@
+<map id="ImGui_ImplMetal_RenderDrawData" name="ImGui_ImplMetal_RenderDrawData">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,95,257,121"/>
+<area shape="rect" id="Node000002" href="$interfaceMetalContext.html#a0072d0861f0eb6fb3b86f5ef8cdc58a1" title=" " alt="" coords="305,5,545,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="174,93,305,55,335,46,336,51,306,60,176,98"/>
+<area shape="rect" id="Node000003" href="$structImDrawCmd.html#a8ba7df6d136db6e33d850acc9291224f" title=" " alt="" coords="340,70,511,95"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="257,94,326,89,327,94,258,100"/>
+<area shape="rect" id="Node000004" href="$imgui__impl__metal_8mm.html#a840d5492f917ef65adfc34bb52266382" title=" " alt="" coords="307,119,543,145"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="258,116,294,119,294,124,257,121"/>
+<area shape="rect" id="Node000007" href="$interfaceMetalContext.html#aac2bd030147e62717964be692e0bd95d" title=" " alt="" coords="314,169,537,223"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="176,118,321,162,319,167,174,123"/>
+<area shape="rect" id="Node000005" href="$structImTextureData.html#a95ba3b442e17cc2a7c9ab4b538011005" title=" " alt="" coords="593,95,781,121"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="543,119,580,115,580,120,544,124"/>
+<area shape="rect" id="Node000006" href="$structImTextureData.html#ab8d44d2241e397f28649e6cc606da1ec" title=" " alt="" coords="596,145,779,170"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="544,141,583,145,582,150,543,146"/>
+</map>

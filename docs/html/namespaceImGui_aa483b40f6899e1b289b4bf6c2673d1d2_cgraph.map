@@ -1,0 +1,19 @@
+<map id="ImGui::RenderTextWrapped" name="ImGui::RenderTextWrapped">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,79,205,104"/>
+<area shape="rect" id="Node000002" href="$structImDrawList.html#ac5221bd86b3429f6d5b6e6ffe454942d" title=" " alt="" coords="266,29,422,55"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="167,76,268,55,269,60,168,81"/>
+<area shape="rect" id="Node000003" href="$namespaceImGui.html#a0de2d9bd347d9866511eb8d014e62556" title=" " alt="" coords="268,79,420,104"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="205,89,254,89,254,94,205,94"/>
+<area shape="rect" id="Node000005" href="$namespaceImGui.html#a7a0d62e33f2236ec2f789e24ca0fb56f" title=" " alt="" coords="253,160,435,185"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="144,102,293,153,292,158,143,107"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="305,31,297,21,301,11,317,5,344,3,377,7,390,16,387,20,375,11,344,8,319,10,305,15,302,20,309,27"/>
+<area shape="rect" id="Node000004" href="$namespaceImGui.html#abe2691de0b1a71c774ab24cc91564a94" title=" " alt="" coords="490,62,685,102"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="420,86,476,84,476,89,420,91"/>
+<area shape="poly" id="edge8_Node000005_Node000005" title=" " alt="" coords="305,162,297,152,301,142,317,136,344,133,377,137,390,147,387,151,375,142,344,139,319,141,305,146,302,151,309,158"/>
+<area shape="rect" id="Node000006" href="$namespaceImGui.html#a7671e1dbc803a31b06081b52a771d83f" title=" " alt="" coords="483,127,692,152"/>
+<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="435,158,481,151,481,157,435,163"/>
+<area shape="rect" id="Node000007" href="$imgui_8cpp.html#a03518d9439506b890f4568f682835dba" title=" " alt="" coords="528,176,647,201"/>
+<area shape="poly" id="edge7_Node000005_Node000007" title=" " alt="" coords="435,176,514,181,514,187,435,181"/>
+<area shape="rect" id="Node000008" href="$namespaceImGui.html#aa548475d8f771ab6524d73d900a41198" title=" " alt="" coords="528,225,647,251"/>
+<area shape="poly" id="edge9_Node000005_Node000008" title=" " alt="" coords="386,183,483,211,516,220,515,225,482,217,385,188"/>
+</map>

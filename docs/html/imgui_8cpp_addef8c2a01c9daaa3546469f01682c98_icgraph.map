@@ -1,0 +1,9 @@
+<map id="ImFileGetSize" name="ImFileGetSize">
+<area shape="rect" id="Node000001" title=" " alt="" coords="493,42,605,67"/>
+<area shape="rect" id="Node000002" href="$imgui_8cpp.html#acdc4b377b19c5dbd32e76bd0066c8476" title=" " alt="" coords="284,42,445,67"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="479,57,445,57,445,52,479,52"/>
+<area shape="rect" id="Node000003" href="$structImFontAtlas.html#a4c6bafad7f84b9de141e70b549b3601c" title=" " alt="" coords="23,5,218,45"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="270,46,218,40,219,34,271,41"/>
+<area shape="rect" id="Node000004" href="$namespaceImGui.html#a4bf22fb84ba768fc18383af50e8c217f" title=" " alt="" coords="5,70,236,95"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="271,68,232,73,231,67,270,63"/>
+</map>

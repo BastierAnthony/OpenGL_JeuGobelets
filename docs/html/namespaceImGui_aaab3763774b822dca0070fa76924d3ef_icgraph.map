@@ -1,0 +1,11 @@
+<map id="ImGui::NavMoveRequestSubmit" name="ImGui::NavMoveRequestSubmit">
+<area shape="rect" id="Node000001" title=" " alt="" coords="519,31,749,56"/>
+<area shape="rect" id="Node000002" href="$namespaceImGui.html#ad2df2e91500b9ebd279b825684750bb5" title=" " alt="" coords="293,5,429,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="505,34,429,27,430,22,505,29"/>
+<area shape="rect" id="Node000003" href="$namespaceImGui.html#ae85e5fba7e88cea8bd3ba5b687c979f2" title=" " alt="" coords="252,55,471,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="505,57,471,60,471,55,505,52"/>
+<area shape="rect" id="Node000004" href="$structExampleAppConsole.html#a0518a09c7e8648dd52c7c06df19ac17a" title=" " alt="" coords="5,25,204,51"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="238,56,204,52,205,47,239,51"/>
+<area shape="rect" id="Node000005" href="$structExampleAssetsBrowser.html#a2b36e1f9b7d764e547611baa4c7fd8d1" title=" " alt="" coords="17,75,192,115"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="239,83,192,88,192,83,238,78"/>
+</map>

@@ -1,0 +1,13 @@
+<map id="external/imgui/backends/imgui_impl_metal.h" name="external/imgui/backends/imgui_impl_metal.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="499,5,681,45"/>
+<area shape="rect" id="Node000002" href="$imgui__impl__metal_8mm.html" title=" " alt="" coords="5,93,188,133"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="486,47,200,96,189,98,188,93,199,91,485,42"/>
+<area shape="rect" id="Node000003" href="$example__apple__metal_2main_8mm.html" title=" " alt="" coords="212,93,451,133"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="521,52,389,96,387,91,519,47"/>
+<area shape="rect" id="Node000004" href="$example__glfw__metal_2main_8mm.html" title=" " alt="" coords="475,93,705,133"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="593,59,593,93,587,93,587,59"/>
+<area shape="rect" id="Node000005" href="$example__sdl2__metal_2main_8mm.html" title=" " alt="" coords="729,93,958,133"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="659,47,789,91,787,96,658,52"/>
+<area shape="rect" id="Node000006" href="$example__sdl3__metal_2main_8mm.html" title=" " alt="" coords="982,93,1211,133"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="696,42,986,91,985,96,695,47"/>
+</map>

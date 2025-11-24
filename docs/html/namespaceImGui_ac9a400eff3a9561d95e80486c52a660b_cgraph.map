@@ -1,0 +1,17 @@
+<map id="ImGui::IsItemHovered" name="ImGui::IsItemHovered">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,107,171,132"/>
+<area shape="rect" id="Node000002" href="$structImGuiWindow.html#a462f82a6567ca87a689a2aec87468083" title=" " alt="" coords="237,56,451,81"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="153,104,265,81,266,87,154,109"/>
+<area shape="rect" id="Node000006" href="$namespaceImGui.html#add3290865a67327258c3a32b695adb28" title=" " alt="" coords="263,107,425,132"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="171,117,249,117,249,122,171,122"/>
+<area shape="rect" id="Node000007" href="$namespaceImGui.html#ab3095c274afa3c3d73e1d5cae190f469" title=" " alt="" coords="219,157,469,183"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="154,130,266,152,265,157,153,135"/>
+<area shape="rect" id="Node000003" href="$structImVector.html#a2d80e87e81b1b01143c8d8be93e6fde1" title=" " alt="" coords="563,5,682,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="414,53,550,28,551,34,415,59"/>
+<area shape="rect" id="Node000004" href="$imgui_8cpp.html#adcff81c770c78d6427764e29369dd254" title=" " alt="" coords="571,55,674,80"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="451,65,557,65,557,70,451,71"/>
+<area shape="rect" id="Node000005" href="$namespaceImGui.html#a2ea45df28efe42db27071f5621cb792a" title=" " alt="" coords="521,104,724,129"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="419,79,535,99,534,104,418,84"/>
+<area shape="rect" id="Node000008" href="$namespaceImGui.html#a48de6990762aa67d7da5c3264b92d44f" title=" " alt="" coords="517,154,728,194"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="470,169,504,170,504,175,470,174"/>
+</map>

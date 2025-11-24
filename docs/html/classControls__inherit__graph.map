@@ -1,0 +1,7 @@
+<map id="Controls" name="Controls">
+<area shape="rect" id="Node000001" title=" " alt="" coords="91,5,167,31"/>
+<area shape="rect" id="Node000002" href="$classFPSControls.html" title=" " alt="" coords="5,79,105,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="109,42,69,80,65,77,105,38"/>
+<area shape="rect" id="Node000003" href="$classNavigationControls.html" title=" " alt="" coords="130,79,277,104"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="152,38,193,77,189,80,149,42"/>
+</map>

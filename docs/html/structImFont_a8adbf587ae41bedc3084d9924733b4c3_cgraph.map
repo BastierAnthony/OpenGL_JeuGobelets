@@ -1,0 +1,33 @@
+<map id="ImFont::GetFontBaked" name="ImFont::GetFontBaked">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,109,172,135"/>
+<area shape="rect" id="Node000002" href="$namespaceImGui.html#a1eeda2689723ce71d2ca769c313cba9b" title=" " alt="" coords="220,84,424,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="172,110,206,107,207,112,173,116"/>
+<area shape="rect" id="Node000003" href="$imgui__draw_8cpp.html#a58a2aab4435ade7b1ad6ada67f0a509f" title=" " alt="" coords="221,133,423,159"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="173,128,207,132,207,137,172,133"/>
+<area shape="rect" id="Node000004" href="$structImGuiStorage.html#a2b203317f3f488818e9b9f416fe35332" title=" " alt="" coords="977,53,1188,79"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="386,131,423,118,446,103,456,95,471,89,535,72,600,60,733,48,857,46,964,51,963,56,857,51,733,53,601,66,536,78,473,94,459,100,449,107,425,123,387,136"/>
+<area shape="rect" id="Node000009" href="$imgui__draw_8cpp.html#a664ece5afb972dbbf75434f405adf8b8" title=" " alt="" coords="495,104,660,129"/>
+<area shape="poly" id="edge8_Node000003_Node000009" title=" " alt="" coords="423,132,481,125,481,130,424,137"/>
+<area shape="rect" id="Node000013" href="$imgui__draw_8cpp.html#ae609b8a5b7435384bd3ba05ce11e76ff" title=" " alt="" coords="472,154,683,194"/>
+<area shape="poly" id="edge14_Node000003_Node000013" title=" " alt="" coords="424,154,459,158,458,164,423,160"/>
+<area shape="rect" id="Node000014" href="$imgui__draw_8cpp.html#afcf5d4f446f3dc0411abd7b5374afaea" title=" " alt="" coords="490,219,665,244"/>
+<area shape="poly" id="edge15_Node000003_Node000014" title=" " alt="" coords="352,156,408,180,473,203,505,213,503,218,471,209,406,185,350,161"/>
+<area shape="rect" id="Node000005" href="$imgui_8cpp.html#a409bfd6de574854cd644636ea13b6a8a" title=" " alt="" coords="1240,55,1359,80"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="1189,64,1226,64,1226,70,1188,69"/>
+<area shape="rect" id="Node000006" href="$structImVector.html#a541c8cd4b844f5276f10d160cb500533" title=" " alt="" coords="1237,5,1362,31"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="1140,51,1228,31,1229,36,1141,56"/>
+<area shape="rect" id="Node000007" href="$structImVector.html#a3a097635d464b1b70dc7d59996a88b28" title=" " alt="" coords="1411,19,1600,44"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="1362,19,1397,22,1397,27,1362,25"/>
+<area shape="rect" id="Node000008" href="$structImVector.html#a0f14f5736c3372157856eebb67123b75" title=" " alt="" coords="1437,80,1574,105"/>
+<area shape="poly" id="edge7_Node000006_Node000008" title=" " alt="" coords="1337,28,1457,73,1456,78,1335,33"/>
+<area shape="rect" id="Node000010" href="$structImStableVector.html#ab5dad3f7b976679f0d7ce82b47312739" title=" " alt="" coords="731,104,929,129"/>
+<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="660,114,717,114,717,119,660,119"/>
+<area shape="rect" id="Node000011" href="$structImStableVector.html#ad3413a7a930eb4611e62fe834d637c6d" title=" " alt="" coords="993,104,1172,129"/>
+<area shape="poly" id="edge10_Node000010_Node000011" title=" " alt="" coords="929,114,980,114,980,119,929,119"/>
+<area shape="rect" id="Node000012" href="$structImVector.html#ac371dd62e56ae486b1a5038cf07eee56" title=" " alt="" coords="1236,104,1363,129"/>
+<area shape="poly" id="edge11_Node000011_Node000012" title=" " alt="" coords="1172,114,1222,114,1222,119,1172,119"/>
+<area shape="poly" id="edge12_Node000012_Node000007" title=" " alt="" coords="1332,102,1362,89,1410,65,1455,46,1457,51,1412,70,1364,94,1334,106"/>
+<area shape="poly" id="edge13_Node000012_Node000008" title=" " alt="" coords="1362,107,1423,100,1423,105,1363,112"/>
+<area shape="rect" id="Node000015" href="$imgui_8cpp.html#adcff81c770c78d6427764e29369dd254" title=" " alt="" coords="779,219,881,244"/>
+<area shape="poly" id="edge16_Node000014_Node000015" title=" " alt="" coords="665,229,765,229,765,234,665,234"/>
+</map>

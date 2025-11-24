@@ -1,0 +1,13 @@
+<map id="ImGui_ImplAllegro5_UpdateTexture" name="ImGui_ImplAllegro5_UpdateTexture">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,105,156,145"/>
+<area shape="rect" id="Node000002" href="$structImTextureData.html#a70eaa73e5355debcada462a50e5bab0b" title=" " alt="" coords="211,5,398,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="105,102,149,70,203,40,222,32,224,37,205,44,152,75,108,107"/>
+<area shape="rect" id="Node000003" href="$structImTextureData.html#ae7e2edcf13504e8c6de654c5e4127d3b" title=" " alt="" coords="204,55,405,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="156,103,203,90,239,81,241,86,205,95,157,108"/>
+<area shape="rect" id="Node000004" href="$structImTextureData.html#a1029242221dd524bcd38564e54a804d5" title=" " alt="" coords="211,105,399,145"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="156,122,197,122,197,127,156,127"/>
+<area shape="rect" id="Node000005" href="$structImTextureData.html#a95ba3b442e17cc2a7c9ab4b538011005" title=" " alt="" coords="211,169,399,195"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="157,142,205,154,241,163,239,169,203,159,156,147"/>
+<area shape="rect" id="Node000006" href="$structImTextureData.html#ab8d44d2241e397f28649e6cc606da1ec" title=" " alt="" coords="213,219,396,244"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="108,143,152,174,205,204,228,212,226,217,203,208,149,178,105,147"/>
+</map>

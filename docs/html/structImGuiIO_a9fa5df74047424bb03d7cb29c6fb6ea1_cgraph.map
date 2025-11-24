@@ -1,0 +1,10 @@
+<map id="ImGuiIO::AddMouseButtonEvent" name="ImGuiIO::AddMouseButtonEvent">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,31,236,56"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="82,32,73,22,78,12,94,6,121,4,154,8,167,17,164,22,152,13,121,9,95,11,81,16,79,22,86,29"/>
+<area shape="rect" id="Node000002" href="$structImVector.html#aab5df48e0711a48bd12f3206e08c4108" title=" " alt="" coords="284,31,441,56"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="236,41,270,41,270,46,236,46"/>
+<area shape="rect" id="Node000003" href="$structImVector.html#a3a097635d464b1b70dc7d59996a88b28" title=" " alt="" coords="489,5,679,31"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="441,32,475,28,476,33,442,37"/>
+<area shape="rect" id="Node000004" href="$structImVector.html#a0f14f5736c3372157856eebb67123b75" title=" " alt="" coords="515,55,653,80"/>
+<area shape="poly" id="edge4_Node000002_Node000004" title=" " alt="" coords="442,49,502,56,501,61,441,55"/>
+</map>

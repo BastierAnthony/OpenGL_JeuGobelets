@@ -1,0 +1,26 @@
+<map id="object.h" name="object.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="423,5,498,31"/>
+<area shape="rect" id="Node000002" href="$object_8cpp.html" title=" " alt="" coords="5,152,95,177"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="416,38,83,154,82,149,414,33"/>
+<area shape="rect" id="Node000003" href="$renderer_8h.html" title=" " alt="" coords="417,79,505,104"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="463,44,463,79,458,79,458,44"/>
+<area shape="rect" id="Node000012" href="$userinterface_8cpp.html" title=" " alt="" coords="529,79,664,104"/>
+<area shape="poly" id="edge12_Node000001_Node000012" title=" " alt="" coords="496,34,576,76,573,81,493,39"/>
+<area shape="poly" id="edge5_Node000003_Node000002" title=" " alt="" coords="404,104,108,155,96,157,95,152,107,149,403,99"/>
+<area shape="rect" id="Node000004" href="$camera_8cpp.html" title=" " alt="" coords="119,152,218,177"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="404,109,216,155,215,149,403,104"/>
+<area shape="rect" id="Node000005" href="$main_8cpp.html" title=" " alt="" coords="242,152,325,177"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="420,112,313,154,311,149,418,107"/>
+<area shape="rect" id="Node000006" href="$renderer_8cpp.html" title=" " alt="" coords="349,152,452,177"/>
+<area shape="poly" id="edge6_Node000003_Node000006" title=" " alt="" coords="444,116,412,154,408,150,440,113"/>
+<area shape="rect" id="Node000007" href="$shader_8cpp.html" title=" " alt="" coords="476,152,568,177"/>
+<area shape="poly" id="edge7_Node000003_Node000007" title=" " alt="" coords="482,113,514,150,510,154,478,116"/>
+<area shape="rect" id="Node000008" href="$texture_8cpp.html" title=" " alt="" coords="593,152,689,177"/>
+<area shape="poly" id="edge8_Node000003_Node000008" title=" " alt="" coords="503,106,612,149,610,154,501,111"/>
+<area shape="rect" id="Node000009" href="$uvbuffer_8cpp.html" title=" " alt="" coords="713,152,816,177"/>
+<area shape="poly" id="edge9_Node000003_Node000009" title=" " alt="" coords="519,103,716,149,715,155,517,109"/>
+<area shape="rect" id="Node000010" href="$vertexarray_8cpp.html" title=" " alt="" coords="841,152,963,177"/>
+<area shape="poly" id="edge10_Node000003_Node000010" title=" " alt="" coords="519,101,676,127,829,149,841,151,840,156,828,155,675,132,518,107"/>
+<area shape="rect" id="Node000011" href="$vertexbuffer_8cpp.html" title=" " alt="" coords="987,152,1115,177"/>
+<area shape="poly" id="edge11_Node000003_Node000011" title=" " alt="" coords="519,101,648,118,749,127,849,135,976,149,987,151,987,156,975,155,849,141,749,133,648,123,518,107"/>
+</map>

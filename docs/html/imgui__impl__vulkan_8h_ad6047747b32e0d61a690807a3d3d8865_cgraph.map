@@ -1,0 +1,9 @@
+<map id="ImGui_ImplVulkanH_DestroyWindow" name="ImGui_ImplVulkanH_DestroyWindow">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,55,213,95"/>
+<area shape="rect" id="Node000002" href="$structImVector.html#ae2d401b4ec5f1113cdb8edb5a61a38f7" title=" " alt="" coords="305,5,425,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="199,53,294,31,295,36,200,58"/>
+<area shape="rect" id="Node000003" href="$imgui__impl__vulkan_8cpp.html#a7bdbd122b66063f3df95a0eafa5bb7dd" title=" " alt="" coords="261,55,469,95"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="213,73,248,73,248,78,213,78"/>
+<area shape="rect" id="Node000004" href="$imgui__impl__vulkan_8cpp.html#ae5ddca6b231ca2e88b968af9440ac206" title=" " alt="" coords="261,119,469,159"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="191,93,273,113,271,119,189,98"/>
+</map>

@@ -1,0 +1,9 @@
+<map id="ImRect::GetBR" name="ImRect::GetBR">
+<area shape="rect" id="Node000001" title=" " alt="" coords="625,13,743,38"/>
+<area shape="rect" id="Node000002" href="$namespaceImGui.html#a8dc671f87ed281b6445ce6ae4ab25183" title=" " alt="" coords="419,13,577,38"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="612,28,577,28,577,23,612,23"/>
+<area shape="rect" id="Node000003" href="$namespaceImGui.html#a1e55711a21f97d5dff919d697d3a7201" title=" " alt="" coords="228,13,371,38"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="405,28,371,28,371,23,405,23"/>
+<area shape="rect" id="Node000004" href="$structExampleAssetsBrowser.html#a2b36e1f9b7d764e547611baa4c7fd8d1" title=" " alt="" coords="5,5,180,45"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="214,28,180,28,180,23,214,23"/>
+</map>

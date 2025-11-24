@@ -1,0 +1,11 @@
+<map id="external/imgui/examples/libs/usynergy/uSynergy.c" name="external/imgui/examples/libs/usynergy/uSynergy.c">
+<area shape="rect" id="Node000001" title=" " alt="" coords="63,5,249,45"/>
+<area shape="rect" id="Node000002" href="$uSynergy_8h.html" title=" " alt="" coords="5,93,99,119"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="132,48,80,87,77,83,129,43"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="123,93,189,119"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="159,46,159,79,153,79,153,46"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="214,93,285,119"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="180,44,226,82,223,86,177,48"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="17,167,87,192"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="55,119,55,153,49,153,49,119"/>
+</map>

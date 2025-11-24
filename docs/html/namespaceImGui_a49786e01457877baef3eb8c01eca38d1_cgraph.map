@@ -1,0 +1,16 @@
+<map id="ImGui::TableSettingsAddSettingsHandler" name="ImGui::TableSettingsAddSettingsHandler">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,97,240,137"/>
+<area shape="rect" id="Node000002" href="$namespaceImGui.html#ade13c9d3114fb2fae235a29a6388495d" title=" " alt="" coords="288,79,487,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="240,103,274,100,274,105,240,108"/>
+<area shape="rect" id="Node000004" href="$imgui_8cpp.html#ab6659b5d67f7a3369e099ce890e12223" title=" " alt="" coords="832,104,923,129"/>
+<area shape="poly" id="edge7_Node000001_Node000004" title=" " alt="" coords="240,114,818,114,818,119,240,119"/>
+<area shape="rect" id="Node000003" href="$namespaceImGui.html#ad9e15440c52f63aa96ef3b3938d566f8" title=" " alt="" coords="535,79,735,104"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="487,89,521,89,521,94,487,94"/>
+<area shape="rect" id="Node000005" href="$structImVector.html#aab5df48e0711a48bd12f3206e08c4108" title=" " alt="" coords="556,29,713,55"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="451,76,556,55,557,60,452,81"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="735,99,819,108,818,113,735,104"/>
+<area shape="rect" id="Node000006" href="$structImVector.html#a3a097635d464b1b70dc7d59996a88b28" title=" " alt="" coords="783,55,972,80"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="714,48,769,53,769,59,714,53"/>
+<area shape="rect" id="Node000007" href="$structImVector.html#a0f14f5736c3372157856eebb67123b75" title=" " alt="" coords="809,5,946,31"/>
+<area shape="poly" id="edge6_Node000005_Node000007" title=" " alt="" coords="714,32,795,23,795,29,714,37"/>
+</map>

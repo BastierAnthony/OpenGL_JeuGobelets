@@ -1,0 +1,9 @@
+<map id="ImGui::IsWindowHovered" name="ImGui::IsWindowHovered">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,31,192,56"/>
+<area shape="rect" id="Node000002" href="$namespaceImGui.html#a6f7161adfdc63f2ef82b35f5124f74e6" title=" " alt="" coords="275,5,455,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="192,32,262,25,262,30,193,37"/>
+<area shape="rect" id="Node000003" href="$namespaceImGui.html#ab3095c274afa3c3d73e1d5cae190f469" title=" " alt="" coords="240,55,491,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="193,49,226,52,226,57,192,54"/>
+<area shape="rect" id="Node000004" href="$namespaceImGui.html#a48de6990762aa67d7da5c3264b92d44f" title=" " alt="" coords="539,47,749,87"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="491,65,525,65,525,70,491,70"/>
+</map>

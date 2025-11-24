@@ -1,0 +1,19 @@
+<map id="ImGui_ImplGlfw_RestoreCallbacks" name="ImGui_ImplGlfw_RestoreCallbacks">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,179,252,204"/>
+<area shape="rect" id="Node000002" href="$group__input.html#ga07b2959b23dc3e466ce7475746021002" title="Sets the Unicode character callback." alt="" coords="329,5,485,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="138,177,201,111,247,72,299,40,315,33,317,37,301,44,250,77,205,115,142,180"/>
+<area shape="rect" id="Node000003" href="$group__input.html#gaa20014985561efeb2c53f1956f727830" title="Sets the cursor enter/exit callback." alt="" coords="306,55,509,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="146,176,211,134,254,110,299,89,322,81,323,86,301,94,256,114,214,138,149,181"/>
+<area shape="rect" id="Node000004" href="$group__input.html#ga9c49c0d3d3c775c3124726f1d902124d" title="Sets the cursor position callback." alt="" coords="312,104,503,129"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="169,176,299,138,333,130,334,135,301,143,171,181"/>
+<area shape="rect" id="Node000005" href="$group__input.html#gaa73bb92f628a2a0be9c132d56f19362c" title="Sets the key callback." alt="" coords="332,153,483,179"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="252,177,318,171,319,177,253,183"/>
+<area shape="rect" id="Node000006" href="$group__monitor.html#gacfa9978e57c73670577d530df23bf275" title="Sets the monitor configuration callback." alt="" coords="319,203,495,228"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="252,199,306,204,305,209,252,205"/>
+<area shape="rect" id="Node000007" href="$group__input.html#ga20e5ba1ce4e086aedd48a06dc311c95f" title="Sets the mouse button callback." alt="" coords="301,252,513,277"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="174,201,301,237,338,246,337,251,299,242,172,207"/>
+<area shape="rect" id="Node000008" href="$group__input.html#ga29011514e93368712a3063a28707ced3" title="Sets the scroll callback." alt="" coords="326,301,489,327"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="150,202,215,243,257,266,301,286,328,295,326,300,299,291,255,271,212,248,147,207"/>
+<area shape="rect" id="Node000009" href="$group__window.html#gac89c6534ba7fbab6f6c68b855656c0d4" title="Sets the focus callback for the specified window." alt="" coords="300,351,515,376"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="143,202,206,267,251,304,301,336,320,344,318,349,299,340,248,308,202,271,139,206"/>
+</map>
