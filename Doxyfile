@@ -1,0 +1,11 @@
+PROJECT_NAME           = "OpenGLEvaluationBastierAnthony"
+OUTPUT_DIRECTORY       = docs
+RECURSIVE              = YES
+OPTIMIZE_OUTPUT_FOR_C  = YES
+EXTRACT_PRIVATE        = NO
+GENERATE_LATEX         = NO
+HAVE_DOT               = YES
+CALL_GRAPH             = YES
+CALLER_GRAPH           = YES
+EXTRACT_ALL            = YES
+
